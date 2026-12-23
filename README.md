@@ -1,5 +1,9 @@
 # Customer Churn Prediction & Retention Analytics
 
+## Live Demo
+
+[Click here to explore the Customer Churn Analytics Dashboard](https://customer-churn-analytics-6sndkusivuweuthbhe3ihn.streamlit.app/)
+
 ## Project Overview
 This project focuses on predicting customer churn using machine learning and presenting customer retention insights through an interactive Streamlit dashboard.
 
