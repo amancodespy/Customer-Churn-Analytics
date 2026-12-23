@@ -1,0 +1,1408 @@
+Customer_ID,Actual_Churn,Churn_Probability,Risk_Category,Retention_Strategy
+0604-THJFP,0,0.03796187289329838,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4059-IIEBK,0,0.8469983984187928,High Risk,Priority: Personal retention call and customized offer
+2228-BZDEE,0,0.04487195944887942,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2839-RFSQE,1,0.2761834037951026,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5360-LJCNJ,0,0.3192507385509083,Medium Risk,Engagement: Loyalty benefits and service check-in
+7752-XUSCI,1,0.6583907902361608,High Risk,Priority: Personal retention call and customized offer
+8277-RVRSV,0,0.04853720816987819,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3530-CRZSB,0,0.27954712322145503,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2845-HSJCY,1,0.7961990140963688,High Risk,Priority: Personal retention call and customized offer
+0336-KXKFK,0,0.04425783760737385,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7044-YAACC,0,0.7950128477612259,High Risk,Priority: Personal retention call and customized offer
+5396-IZEPB,0,0.27739994836690696,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3317-VLGQT,0,0.7934842375556822,High Risk,Priority: Personal retention call and customized offer
+6967-PEJLL,0,0.19604124170174567,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2091-MJTFX,1,0.32676032838364444,Medium Risk,Engagement: Loyalty benefits and service check-in
+2034-GDRCN,1,0.9330350706667243,High Risk,Priority: Personal retention call and customized offer
+8676-TRMJS,1,0.8264770131804869,High Risk,Priority: Personal retention call and customized offer
+6298-QDFNH,1,0.7855119924302728,High Risk,Priority: Personal retention call and customized offer
+0701-TJSEF,0,0.3631264863499542,Medium Risk,Engagement: Loyalty benefits and service check-in
+5743-KHMNA,0,0.04029104833449807,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0613-WUXUM,0,0.03234901967400883,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3137-LUPIX,0,0.6419935997543926,High Risk,Priority: Personal retention call and customized offer
+3716-UVSPD,0,0.6883999036101325,High Risk,Priority: Personal retention call and customized offer
+4800-CZMPC,1,0.3114770264294695,Medium Risk,Engagement: Loyalty benefits and service check-in
+5144-PQCDZ,0,0.27228314296209627,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9286-DOJGF,1,0.603094082369501,High Risk,Priority: Personal retention call and customized offer
+6258-NGCNG,0,0.28971124473046767,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1335-MXCSE,0,0.10182776681507376,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6322-HRPFA,0,0.1979572888255723,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6646-QVXLR,1,0.5015739067966866,Medium Risk,Engagement: Loyalty benefits and service check-in
+6941-KXRRV,0,0.20095679958297674,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3716-BDVDB,1,0.9522878732991544,High Risk,Priority: Personal retention call and customized offer
+2465-BLLEU,0,0.6281629404667891,High Risk,Priority: Personal retention call and customized offer
+1525-LNLOJ,0,0.10321731647995026,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0390-DCFDQ,1,0.8716354736495743,High Risk,Priority: Personal retention call and customized offer
+0258-NOKBL,0,0.7499973673044825,High Risk,Priority: Personal retention call and customized offer
+6303-KFWSL,0,0.2115437577253753,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1194-BHJYC,0,0.04540287052681313,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5049-GLYVG,1,0.4939463895583037,Medium Risk,Engagement: Loyalty benefits and service check-in
+1685-VAYJF,0,0.5041947828535855,Medium Risk,Engagement: Loyalty benefits and service check-in
+2348-KCJLT,0,0.10815338817486438,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6425-JWTDV,0,0.03751403889599748,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3022-BEXHZ,0,0.331245470624679,Medium Risk,Engagement: Loyalty benefits and service check-in
+0670-ANMUU,0,0.2970341679170051,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6349-JDHQP,0,0.041743169989277296,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0961-ZWLVI,0,0.3455414612431552,Medium Risk,Engagement: Loyalty benefits and service check-in
+9289-LBQVU,0,0.2278613618878487,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4759-PXTAN,0,0.24954490559210915,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6695-AMZUF,0,0.0379418468330338,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9114-AAFQH,0,0.22216991530097516,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9992-UJOEL,0,0.7265121864038613,High Risk,Priority: Personal retention call and customized offer
+1776-SPBWV,0,0.0707522749834235,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3692-JHONH,0,0.5255451116152345,Medium Risk,Engagement: Loyalty benefits and service check-in
+7495-OOKFY,1,0.8363698508435924,High Risk,Priority: Personal retention call and customized offer
+5982-PSMKW,0,0.08172826682133971,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3298-QEICA,0,0.08227421784721406,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8757-TFHHJ,0,0.6839129280776973,High Risk,Priority: Personal retention call and customized offer
+5022-JNQEQ,0,0.7217976672561557,High Risk,Priority: Personal retention call and customized offer
+2418-TPEUN,0,0.019423166496768916,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4229-CZMLL,1,0.8433997581731287,High Risk,Priority: Personal retention call and customized offer
+0191-EQUUH,0,0.08526749213331052,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3099-OONVS,0,0.3386313219325836,Medium Risk,Engagement: Loyalty benefits and service check-in
+0491-KAPQG,0,0.7170027475559447,High Risk,Priority: Personal retention call and customized offer
+1090-ESELR,0,0.12945171911026154,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2208-NKVVH,0,0.03131648298783959,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9496-IVVRP,0,0.3425146055176069,Medium Risk,Engagement: Loyalty benefits and service check-in
+5016-LIPDW,0,0.043558831286307005,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8204-TIFGJ,0,0.19494078280081983,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7684-XSZIY,0,0.009091302735508636,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0440-QEXBZ,0,0.3494032257012776,Medium Risk,Engagement: Loyalty benefits and service check-in
+6285-FTQBF,0,0.01152212674897086,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3707-GNWHM,1,0.9087726802752777,High Risk,Priority: Personal retention call and customized offer
+0019-GFNTW,0,0.06497609698191155,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8988-ECPJR,1,0.5666698162648951,Medium Risk,Engagement: Loyalty benefits and service check-in
+9397-TZSHA,0,0.045398969265344216,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1989-PRJHP,1,0.7121704353340145,High Risk,Priority: Personal retention call and customized offer
+3587-PMCOY,0,0.5413513803166448,Medium Risk,Engagement: Loyalty benefits and service check-in
+8292-FRFZQ,0,0.09640676595583048,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1775-KWJKQ,0,0.06407518878245377,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6137-MFAJN,0,0.47681380329981665,Medium Risk,Engagement: Loyalty benefits and service check-in
+1395-WSWXR,0,0.027381879111813483,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9046-JBFWA,0,0.16100275051282587,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9871-ELEYA,0,0.08780543351712036,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6712-OAWRH,1,0.7122895697891736,High Risk,Priority: Personal retention call and customized offer
+2361-UPSND,0,0.1381687802061599,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4817-KEQSP,0,0.013161274411886782,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2842-BCQGE,0,0.5929988909769246,Medium Risk,Engagement: Loyalty benefits and service check-in
+4190-MFLUW,1,0.358657488164605,Medium Risk,Engagement: Loyalty benefits and service check-in
+1640-PLFMP,0,0.9287815994503584,High Risk,Priority: Personal retention call and customized offer
+6635-CPNUN,0,0.5502993883347135,Medium Risk,Engagement: Loyalty benefits and service check-in
+6620-HVDUJ,0,0.19923263914569522,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4706-AXVKM,1,0.8446957590681617,High Risk,Priority: Personal retention call and customized offer
+5495-GPSRW,0,0.032614502139009,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6847-KJLTS,0,0.5691945726660967,Medium Risk,Engagement: Loyalty benefits and service check-in
+1023-BQXZE,0,0.07348614270954378,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4806-DXQCE,0,0.1725821843845344,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5360-XGYAZ,0,0.01688089895397221,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8631-WUXGY,0,0.6337142443019963,High Risk,Priority: Personal retention call and customized offer
+3780-YVMFA,0,0.5239014197706429,Medium Risk,Engagement: Loyalty benefits and service check-in
+7971-HLVXI,0,0.20706453999253058,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9842-EFSYY,0,0.5253996461189244,Medium Risk,Engagement: Loyalty benefits and service check-in
+0277-BKSQP,0,0.5708726508947115,Medium Risk,Engagement: Loyalty benefits and service check-in
+9154-QDGTH,0,0.44464633835245193,Medium Risk,Engagement: Loyalty benefits and service check-in
+1208-NBVFH,0,0.5057552450696935,Medium Risk,Engagement: Loyalty benefits and service check-in
+0866-QLSIR,1,0.10065717424058111,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9667-TKTVZ,0,0.7095967448619023,High Risk,Priority: Personal retention call and customized offer
+0611-DFXKO,1,0.6525219510214502,High Risk,Priority: Personal retention call and customized offer
+8040-MNRTF,0,0.8959151720675078,High Risk,Priority: Personal retention call and customized offer
+8107-KNCIM,0,0.8353223916684598,High Risk,Priority: Personal retention call and customized offer
+8938-UMKPI,1,0.7121075731577265,High Risk,Priority: Personal retention call and customized offer
+0670-KDOMA,0,0.6558843055390765,High Risk,Priority: Personal retention call and customized offer
+0428-IKYCP,0,0.5704390573395526,Medium Risk,Engagement: Loyalty benefits and service check-in
+0506-YLVKJ,0,0.020082011720170517,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3133-PZNSR,0,0.10110093786274778,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2335-GSODA,0,0.06984792846156164,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0970-ETWGE,1,0.9197922836088912,High Risk,Priority: Personal retention call and customized offer
+9576-SYUHJ,0,0.6052176770420704,High Risk,Priority: Personal retention call and customized offer
+7606-BPHHN,0,0.026241041653730233,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3108-PCCGG,0,0.08694366872907924,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6022-UGGSO,1,0.6921129341648444,High Risk,Priority: Personal retention call and customized offer
+3506-OVLKD,0,0.14361601751865702,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7473-ZBDSN,0,0.04604596604333298,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6766-HFKLA,0,0.22407807743416916,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9139-WQQDY,1,0.3589990734219581,Medium Risk,Engagement: Loyalty benefits and service check-in
+4846-WHAFZ,1,0.7236117032143218,High Risk,Priority: Personal retention call and customized offer
+8896-BQTTI,0,0.47304574403101357,Medium Risk,Engagement: Loyalty benefits and service check-in
+3727-RJMEO,1,0.8831542536509983,High Risk,Priority: Personal retention call and customized offer
+3889-VWBID,0,0.02899681115178389,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7688-AWMDX,0,0.04904009603418187,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6752-APNJL,0,0.22849708476970307,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1270-XKUCC,0,0.02362891089246052,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1024-GUALD,1,0.8183750462926631,High Risk,Priority: Personal retention call and customized offer
+6997-UVGOX,0,0.012883649312727749,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4317-VTEOA,1,0.6979279552024954,High Risk,Priority: Personal retention call and customized offer
+2725-TTRIQ,0,0.02386314257931751,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0307-BCOPK,0,0.05179592520757865,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6372-RFVNS,1,0.9155121476119946,High Risk,Priority: Personal retention call and customized offer
+4749-OJKQU,0,0.8833096030007797,High Risk,Priority: Personal retention call and customized offer
+5575-TPIZQ,0,0.5161490061733663,Medium Risk,Engagement: Loyalty benefits and service check-in
+7706-DZNKK,0,0.21306582923103737,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8092-NLTGF,0,0.041655171865215494,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6295-OSINB,0,0.16942739105728136,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1956-YIFGE,0,0.45308457367021904,Medium Risk,Engagement: Loyalty benefits and service check-in
+6463-MVYRY,0,0.08927332882733793,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4695-VADHF,1,0.4805367966617657,Medium Risk,Engagement: Loyalty benefits and service check-in
+5630-IXDXV,0,0.7393410174031512,High Risk,Priority: Personal retention call and customized offer
+0813-TAXXS,0,0.14920143696770521,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4445-ZJNMU,0,0.8854577596558189,High Risk,Priority: Personal retention call and customized offer
+5356-KZCKT,0,0.05921701927824518,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4644-PIZRT,0,0.22674028642698038,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8181-YHCMF,0,0.045928375450390524,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0742-MOABM,1,0.5409027842395824,Medium Risk,Engagement: Loyalty benefits and service check-in
+6362-QHAFM,0,0.6328253134524807,High Risk,Priority: Personal retention call and customized offer
+3161-ONRWK,0,0.06434131919971132,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0952-KMEEH,1,0.6992789208388779,High Risk,Priority: Personal retention call and customized offer
+6047-SUHPR,0,0.20327996461379544,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4412-YLTKF,1,0.6962765378068766,High Risk,Priority: Personal retention call and customized offer
+1227-UDMZR,0,0.030386845118627825,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1223-UNPKS,0,0.014843484793896522,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7762-ONLJY,0,0.14263087297249444,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0430-IHCDJ,0,0.6421952712892268,High Risk,Priority: Personal retention call and customized offer
+4967-WPNCF,0,0.029647236569216993,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3021-VLNRJ,0,0.0999692162510157,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9103-TCIHJ,1,0.4480955186969216,Medium Risk,Engagement: Loyalty benefits and service check-in
+0835-JKADZ,0,0.22832095443665523,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2346-DJQTB,0,0.5585499141807966,Medium Risk,Engagement: Loyalty benefits and service check-in
+3301-LSLWQ,0,0.39348141939732223,Medium Risk,Engagement: Loyalty benefits and service check-in
+5970-GHJAW,0,0.005993036075749856,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2834-JKOOW,0,0.15231327407409678,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2188-SXWVT,0,0.07667516871935165,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8421-WZOOW,0,0.44406881744694593,Medium Risk,Engagement: Loyalty benefits and service check-in
+9968-FFVVH,0,0.10961382286612133,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1391-UBDAR,0,0.6751353148824022,High Risk,Priority: Personal retention call and customized offer
+0134-XWXCE,0,0.20025805337248226,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7296-PIXQY,0,0.7076624132581005,High Risk,Priority: Personal retention call and customized offer
+6047-YHPVI,1,0.7627664619391313,High Risk,Priority: Personal retention call and customized offer
+0895-LMRSF,0,0.3432893177059732,Medium Risk,Engagement: Loyalty benefits and service check-in
+0004-TLHLJ,1,0.7977212501614365,High Risk,Priority: Personal retention call and customized offer
+2907-ILJBN,0,0.10353462003857627,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7306-YDSOI,0,0.03481350549912886,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4475-NVTLU,0,0.0373279849083368,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9710-ZUSHQ,1,0.5550702076266809,Medium Risk,Engagement: Loyalty benefits and service check-in
+6946-LMSQS,1,0.3688130848992737,Medium Risk,Engagement: Loyalty benefits and service check-in
+8601-QACRS,1,0.6854361779387517,High Risk,Priority: Personal retention call and customized offer
+4231-LZUYM,0,0.011755611738440752,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8380-PEFPE,1,0.9015037625457719,High Risk,Priority: Personal retention call and customized offer
+2867-UIMSS,1,0.9018753015913813,High Risk,Priority: Personal retention call and customized offer
+9814-AOUDH,0,0.06933494374251134,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4032-RMHCI,0,0.14388750466266872,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1452-KIOVK,0,0.6663246403279546,High Risk,Priority: Personal retention call and customized offer
+4365-MSDYN,0,0.30148033186274303,Medium Risk,Engagement: Loyalty benefits and service check-in
+0383-CLDDA,0,0.06375004612016281,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1293-HHSHJ,0,0.03649624500802698,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9822-OAOVB,0,0.7586579418578694,High Risk,Priority: Personal retention call and customized offer
+7249-WBIYX,1,0.8851196015930821,High Risk,Priority: Personal retention call and customized offer
+6652-YFFJO,0,0.5426880377594647,Medium Risk,Engagement: Loyalty benefits and service check-in
+9128-CPXKI,0,0.349810737460992,Medium Risk,Engagement: Loyalty benefits and service check-in
+5127-BZENZ,0,0.0839777533305484,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5924-SNGKP,0,0.03763198377331879,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2919-HBCJO,1,0.8190256350982259,High Risk,Priority: Personal retention call and customized offer
+5622-UEJFI,0,0.05849432613395294,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2000-MPKCA,0,0.4763114642541248,Medium Risk,Engagement: Loyalty benefits and service check-in
+4830-FAXFM,0,0.19995611777576103,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7629-WFGLW,0,0.2984202675915003,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6259-WJQLC,0,0.590394770722278,Medium Risk,Engagement: Loyalty benefits and service check-in
+4854-CIDCF,0,0.8160691800270082,High Risk,Priority: Personal retention call and customized offer
+2074-GUHPQ,0,0.6263354278263282,High Risk,Priority: Personal retention call and customized offer
+7579-OOPEC,1,0.615833735564164,High Risk,Priority: Personal retention call and customized offer
+8714-EUHJO,1,0.6037285997487105,High Risk,Priority: Personal retention call and customized offer
+1707-HABPF,0,0.25943046788580576,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2860-RANUS,1,0.7566948060115322,High Risk,Priority: Personal retention call and customized offer
+5150-ITWWB,0,0.9483321995008297,High Risk,Priority: Personal retention call and customized offer
+4690-LLKUA,1,0.5981295186590984,Medium Risk,Engagement: Loyalty benefits and service check-in
+5716-LIBJC,0,0.5058543424456562,Medium Risk,Engagement: Loyalty benefits and service check-in
+2485-ITVKB,1,0.8364265269753164,High Risk,Priority: Personal retention call and customized offer
+1357-MVDOZ,0,0.39662735193297793,Medium Risk,Engagement: Loyalty benefits and service check-in
+3926-YZVVX,0,0.11213034397319596,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0668-OGMHD,0,0.5572641374994557,Medium Risk,Engagement: Loyalty benefits and service check-in
+7279-BUYWN,1,0.5586387560581598,Medium Risk,Engagement: Loyalty benefits and service check-in
+7338-ERIVA,0,0.09073649114621986,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8049-WJCLQ,0,0.38770640246982274,Medium Risk,Engagement: Loyalty benefits and service check-in
+0388-EOPEX,1,0.6866144320128149,High Risk,Priority: Personal retention call and customized offer
+3296-SILRA,1,0.8601269569152966,High Risk,Priority: Personal retention call and customized offer
+8920-NAVAY,0,0.514523481058718,Medium Risk,Engagement: Loyalty benefits and service check-in
+1834-ABKHQ,0,0.13352888356960554,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3043-TYBNO,0,0.5257457899106477,Medium Risk,Engagement: Loyalty benefits and service check-in
+2573-GYRUU,0,0.6428435414086655,High Risk,Priority: Personal retention call and customized offer
+0979-PHULV,1,0.586204452699159,Medium Risk,Engagement: Loyalty benefits and service check-in
+4918-FYJNT,0,0.4962807935250284,Medium Risk,Engagement: Loyalty benefits and service check-in
+3930-ZGWVE,0,0.5643724981603596,Medium Risk,Engagement: Loyalty benefits and service check-in
+5766-ZJYBB,1,0.5233780487454609,Medium Risk,Engagement: Loyalty benefits and service check-in
+0121-SNYRK,0,0.08428974382293684,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3174-AKMAS,0,0.09435265065542525,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1212-GLHMD,0,0.6905909249361314,High Risk,Priority: Personal retention call and customized offer
+6741-EGCBI,0,0.6054967584258331,High Risk,Priority: Personal retention call and customized offer
+6248-TKCQV,0,0.04042377598697111,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9489-JMTTN,0,0.06893044662471963,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1568-LJSZU,0,0.045758117261136565,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5126-RCXYW,0,0.09573896756029959,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6961-MJKBO,0,0.042676866726890625,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9174-IHETN,0,0.18972410491288524,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4160-AMJTL,1,0.35807350744460903,Medium Risk,Engagement: Loyalty benefits and service check-in
+2257-BOVXD,0,0.4451490969047948,Medium Risk,Engagement: Loyalty benefits and service check-in
+1550-LOAHA,1,0.5090354595293519,Medium Risk,Engagement: Loyalty benefits and service check-in
+1972-XMUWV,0,0.09939840455347362,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2088-IEBAU,0,0.06676693973055921,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0825-CPPQH,0,0.015083826089484142,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2070-FNEXE,1,0.6101432744965142,High Risk,Priority: Personal retention call and customized offer
+1731-TVIUK,1,0.8269434310001269,High Risk,Priority: Personal retention call and customized offer
+1697-NVVGY,0,0.3592961176906181,Medium Risk,Engagement: Loyalty benefits and service check-in
+6754-WKSHP,0,0.127860572525681,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7036-ZZKBD,0,0.25319711518389293,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2203-GHNWN,0,0.6095411110259262,High Risk,Priority: Personal retention call and customized offer
+8722-PRFDV,0,0.07204375283043535,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7527-QNRUS,0,0.09115196422881637,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7861-UVUFT,1,0.7691869572445043,High Risk,Priority: Personal retention call and customized offer
+3563-SVYLG,0,0.04811622433256084,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0431-APWVY,1,0.3650368798687242,Medium Risk,Engagement: Loyalty benefits and service check-in
+1656-DRSMG,0,0.5352310163349985,Medium Risk,Engagement: Loyalty benefits and service check-in
+2027-FECZV,1,0.8511341827421592,High Risk,Priority: Personal retention call and customized offer
+6857-TKDJV,0,0.012764374945726428,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0841-NULXI,1,0.896522468910261,High Risk,Priority: Personal retention call and customized offer
+3891-PUQOD,1,0.7119337983861679,High Risk,Priority: Personal retention call and customized offer
+1229-RCALF,0,0.3863567469634836,Medium Risk,Engagement: Loyalty benefits and service check-in
+2122-SZZZD,0,0.017084394268554706,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2386-LAHRK,1,0.779477844033321,High Risk,Priority: Personal retention call and customized offer
+9112-WSNPU,0,0.642674301679213,High Risk,Priority: Personal retention call and customized offer
+9127-FHJBZ,0,0.08543235738811153,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5301-GAUUY,1,0.5732614386415915,Medium Risk,Engagement: Loyalty benefits and service check-in
+2139-FQHLM,0,0.5085819029214713,Medium Risk,Engagement: Loyalty benefits and service check-in
+8325-QRPZR,0,0.8017970312840347,High Risk,Priority: Personal retention call and customized offer
+5129-JLPIS,0,0.5962231205653977,Medium Risk,Engagement: Loyalty benefits and service check-in
+3796-ENZGF,0,0.052957655796169116,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6769-DYBQN,1,0.5686231828687311,Medium Risk,Engagement: Loyalty benefits and service check-in
+5312-TSZVC,0,0.09815768082581666,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1205-WNWPJ,1,0.5566098474403793,Medium Risk,Engagement: Loyalty benefits and service check-in
+6328-ZPBGN,1,0.9121996876746546,High Risk,Priority: Personal retention call and customized offer
+3392-EHMNK,0,0.1507202657411046,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9224-VTYID,0,0.036584545849301306,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2843-CQMEG,0,0.33601450217946277,Medium Risk,Engagement: Loyalty benefits and service check-in
+4701-AHWMW,1,0.28189597984821474,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1894-IGFSG,1,0.6722864656669167,High Risk,Priority: Personal retention call and customized offer
+0665-XHDJU,0,0.3243913743975688,Medium Risk,Engagement: Loyalty benefits and service check-in
+6174-NRBTZ,0,0.14204174383846074,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7067-KSAZT,1,0.4629166071076581,Medium Risk,Engagement: Loyalty benefits and service check-in
+1140-UKVZG,0,0.21981740904232097,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4248-QPAVC,1,0.624865360502173,High Risk,Priority: Personal retention call and customized offer
+6698-OXETB,0,0.04199493112730524,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5574-NXZIU,0,0.25890754050065257,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0959-WHOKV,0,0.3740410122844388,Medium Risk,Engagement: Loyalty benefits and service check-in
+2458-EOMRE,0,0.3786634949567921,Medium Risk,Engagement: Loyalty benefits and service check-in
+9933-QRGTX,0,0.21809767124719803,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0690-SRQID,0,0.27710201437701815,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1150-WFARN,1,0.18265541793255927,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0363-QJVFX,1,0.47700068022209297,Medium Risk,Engagement: Loyalty benefits and service check-in
+0744-GKNGE,0,0.33003103775917403,Medium Risk,Engagement: Loyalty benefits and service check-in
+6685-GBWJZ,0,0.14189859458438586,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5133-VRSAB,0,0.5467910463328393,Medium Risk,Engagement: Loyalty benefits and service check-in
+5702-KVQRD,0,0.08396454267659723,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5057-RKGLH,0,0.04404961266867612,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9378-FXTIZ,1,0.22194337683870502,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6710-HSJRD,0,0.6093276651186507,High Risk,Priority: Personal retention call and customized offer
+1074-WVEVG,0,0.06203792634896648,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0678-RLHVP,0,0.35886258628434503,Medium Risk,Engagement: Loyalty benefits and service check-in
+1820-TQVEV,1,0.9570828076138084,High Risk,Priority: Personal retention call and customized offer
+1635-FJFCC,0,0.6610499720341872,High Risk,Priority: Personal retention call and customized offer
+0123-CRBRT,0,0.03223678821011985,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4905-JEFDW,1,0.4903170727200208,Medium Risk,Engagement: Loyalty benefits and service check-in
+7401-JIXNM,0,0.07876548478006332,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8990-YOZLV,0,0.06082208793037635,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1092-GANHU,1,0.647884099632385,High Risk,Priority: Personal retention call and customized offer
+5207-PLSTK,0,0.6367461645130306,High Risk,Priority: Personal retention call and customized offer
+2144-BFDSO,0,0.4968601845837518,Medium Risk,Engagement: Loyalty benefits and service check-in
+9624-EGDEQ,0,0.021094976050820124,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7157-SMCFK,0,0.07530329710545593,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4174-LPGTI,1,0.17386302561014255,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9391-DXGGG,0,0.2672573624666497,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8807-ARQET,0,0.569648871774434,Medium Risk,Engagement: Loyalty benefits and service check-in
+9644-KVCNC,0,0.27517667252837685,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5736-YEJAX,0,0.07977380657863054,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0023-UYUPN,0,0.09811942313543454,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1915-OAKWD,0,0.15681540121591445,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8033-VCZGH,0,0.48841967406481207,Medium Risk,Engagement: Loyalty benefits and service check-in
+1436-ZMJAN,0,0.4785694725033911,Medium Risk,Engagement: Loyalty benefits and service check-in
+9507-EXLTT,1,0.907634137314987,High Risk,Priority: Personal retention call and customized offer
+3966-HRMZA,0,0.8200633544333576,High Risk,Priority: Personal retention call and customized offer
+9586-JGQKH,0,0.19473607852403926,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9453-PATOS,0,0.02287493433059115,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8261-GWDBQ,0,0.19417160701274125,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4813-HQMGZ,0,0.8252891323586014,High Risk,Priority: Personal retention call and customized offer
+2883-ILGWO,0,0.5593251336313753,Medium Risk,Engagement: Loyalty benefits and service check-in
+5949-HGVJL,0,0.32864709139227716,Medium Risk,Engagement: Loyalty benefits and service check-in
+6754-LZUKA,0,0.09517255840435063,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6198-ZFIOJ,0,0.8380030383304535,High Risk,Priority: Personal retention call and customized offer
+7409-KIUTL,1,0.8933399407464322,High Risk,Priority: Personal retention call and customized offer
+4323-SADQS,1,0.5247933549063968,Medium Risk,Engagement: Loyalty benefits and service check-in
+2068-WWXQZ,0,0.03793275020019233,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1936-UAFEH,0,0.23895545395982135,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5236-PERKL,1,0.29290992205407956,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8189-HBVRW,0,0.4262871442660336,Medium Risk,Engagement: Loyalty benefits and service check-in
+1370-GGAWX,0,0.3855386124975089,Medium Risk,Engagement: Loyalty benefits and service check-in
+1200-TUZHR,0,0.8758836692653357,High Risk,Priority: Personal retention call and customized offer
+4851-BQDNX,0,0.4871677289128065,Medium Risk,Engagement: Loyalty benefits and service check-in
+8319-QBEHW,0,0.31478651440587585,Medium Risk,Engagement: Loyalty benefits and service check-in
+4250-WAROZ,0,0.4143568285440013,Medium Risk,Engagement: Loyalty benefits and service check-in
+7072-MBHEV,0,0.753875053729168,High Risk,Priority: Personal retention call and customized offer
+8245-UMPYT,1,0.887180537291689,High Risk,Priority: Personal retention call and customized offer
+9522-BNTHX,0,0.5809489798181935,Medium Risk,Engagement: Loyalty benefits and service check-in
+9646-NMHXE,0,0.02762201170935622,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1062-LHZOD,1,0.861891805248366,High Risk,Priority: Personal retention call and customized offer
+1035-IPQPU,0,0.6530654091980905,High Risk,Priority: Personal retention call and customized offer
+8024-XNAFQ,0,0.13778268113255418,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7205-BAIAD,0,0.021901196930444265,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8083-YTZES,1,0.8798149537269125,High Risk,Priority: Personal retention call and customized offer
+4919-IKATY,1,0.6550755364253096,High Risk,Priority: Personal retention call and customized offer
+8975-SKGRX,0,0.15161788408598156,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4029-HPFVY,0,0.7510964804255982,High Risk,Priority: Personal retention call and customized offer
+3519-ZKXGG,1,0.8911985882520118,High Risk,Priority: Personal retention call and customized offer
+5214-CHIWJ,0,0.014852651081670417,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0936-NQLJU,0,0.01819116910858143,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8873-GLDMH,0,0.8315008472161147,High Risk,Priority: Personal retention call and customized offer
+7952-OBOYL,0,0.8019590264574014,High Risk,Priority: Personal retention call and customized offer
+5334-JLAXU,0,0.4186145518057412,Medium Risk,Engagement: Loyalty benefits and service check-in
+7529-ZDFXI,0,0.614062128156712,High Risk,Priority: Personal retention call and customized offer
+4735-ASGMA,1,0.8490295791210865,High Risk,Priority: Personal retention call and customized offer
+2338-BQEZT,0,0.35668820533854195,Medium Risk,Engagement: Loyalty benefits and service check-in
+1493-AMTIE,1,0.5859525415819046,Medium Risk,Engagement: Loyalty benefits and service check-in
+2676-SSLTO,0,0.09053052408365712,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5876-HZVZM,1,0.35273957572192816,Medium Risk,Engagement: Loyalty benefits and service check-in
+8375-DKEBR,1,0.9454133433840946,High Risk,Priority: Personal retention call and customized offer
+7776-QGYJC,0,0.44968395828910956,Medium Risk,Engagement: Loyalty benefits and service check-in
+2866-IKBTM,0,0.5379407174159629,Medium Risk,Engagement: Loyalty benefits and service check-in
+0214-JHPFW,0,0.06808999424970527,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3334-CTHOL,1,0.760399579934464,High Risk,Priority: Personal retention call and customized offer
+7470-MCQTK,1,0.571404714196046,Medium Risk,Engagement: Loyalty benefits and service check-in
+0016-QLJIS,0,0.0227431737580278,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5956-YHHRX,0,0.8426440460864978,High Risk,Priority: Personal retention call and customized offer
+3933-DQPWX,0,0.1326778070969917,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7750-EYXWZ,0,0.30679883277701964,Medium Risk,Engagement: Loyalty benefits and service check-in
+9040-KZVWO,0,0.20892208958455047,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3677-IYRBF,1,0.8560341760639528,High Risk,Priority: Personal retention call and customized offer
+4501-UYKBC,0,0.18012751321287457,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0345-XMMUG,0,0.27642981024139196,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0310-MVLET,1,0.5995819759611238,Medium Risk,Engagement: Loyalty benefits and service check-in
+4521-YEEHE,0,0.7778122560047254,High Risk,Priority: Personal retention call and customized offer
+6429-SHBCB,0,0.4261256715560955,Medium Risk,Engagement: Loyalty benefits and service check-in
+9283-LZQOH,1,0.7618157365269596,High Risk,Priority: Personal retention call and customized offer
+3372-CDXFJ,0,0.10837379591790854,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7075-BNDVQ,0,0.5528554445930899,Medium Risk,Engagement: Loyalty benefits and service check-in
+4056-QHXHZ,0,0.15474470784070327,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5351-QESIO,0,0.7334619071153579,High Risk,Priority: Personal retention call and customized offer
+3374-LXDEV,1,0.7145935423548805,High Risk,Priority: Personal retention call and customized offer
+1087-UDSIH,1,0.3084710799944549,Medium Risk,Engagement: Loyalty benefits and service check-in
+3916-NRPAP,0,0.7911962272181998,High Risk,Priority: Personal retention call and customized offer
+6969-MVBAI,0,0.8960029527794912,High Risk,Priority: Personal retention call and customized offer
+6319-IEJWJ,1,0.7038488137729675,High Risk,Priority: Personal retention call and customized offer
+7912-SYRQT,1,0.804774985069965,High Risk,Priority: Personal retention call and customized offer
+5539-TMZLF,1,0.9354137762884286,High Risk,Priority: Personal retention call and customized offer
+2985-FMWYF,0,0.8162706764091846,High Risk,Priority: Personal retention call and customized offer
+9359-JANWS,0,0.13252993385338607,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3620-EHIMZ,0,0.02630343843318479,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4026-SKKHW,0,0.5998309875870533,Medium Risk,Engagement: Loyalty benefits and service check-in
+8622-ZLFKO,0,0.9140265581192544,High Risk,Priority: Personal retention call and customized offer
+3496-LFSZU,0,0.7732243647579138,High Risk,Priority: Personal retention call and customized offer
+7398-LXGYX,0,0.4622349420592527,Medium Risk,Engagement: Loyalty benefits and service check-in
+3452-ABWRL,0,0.6793818090013508,High Risk,Priority: Personal retention call and customized offer
+7351-MHQVU,0,0.4933554706032743,Medium Risk,Engagement: Loyalty benefits and service check-in
+4060-LDNLU,0,0.8745890914061044,High Risk,Priority: Personal retention call and customized offer
+4648-YPBTM,0,0.06157990576922467,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8660-BUETV,0,0.6898575036530376,High Risk,Priority: Personal retention call and customized offer
+1345-GKDZZ,0,0.20614701035352573,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4112-LUEIZ,1,0.8495537193938276,High Risk,Priority: Personal retention call and customized offer
+5419-KLXBN,1,0.5786210167156921,Medium Risk,Engagement: Loyalty benefits and service check-in
+6233-HXJMX,0,0.6455111419547693,High Risk,Priority: Personal retention call and customized offer
+7398-SKNQZ,0,0.9017332525873405,High Risk,Priority: Personal retention call and customized offer
+5712-PTIWW,1,0.7756866883257455,High Risk,Priority: Personal retention call and customized offer
+2673-ZALNP,0,0.06042200764384193,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6212-ATMLK,0,0.8168870902954378,High Risk,Priority: Personal retention call and customized offer
+9402-ROUMJ,0,0.2852696257654948,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0256-LTHVJ,1,0.6720581274336892,High Risk,Priority: Personal retention call and customized offer
+4785-QRJHC,1,0.2879516527370242,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4999-IEZLT,0,0.14205081876739353,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7868-BGSZA,0,0.3165931129676954,Medium Risk,Engagement: Loyalty benefits and service check-in
+4237-RLAQD,1,0.7819621445728567,High Risk,Priority: Personal retention call and customized offer
+1171-TYKUR,0,0.1974353707347312,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6248-BSHKG,0,0.02266572576069587,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6016-LVTJQ,0,0.19125601243963652,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4667-OHGKG,1,0.5709885830197841,Medium Risk,Engagement: Loyalty benefits and service check-in
+7781-EWARA,0,0.23734011187885884,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5730-DBDSI,0,0.05950703332077959,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9692-TUSXH,1,0.7805450149580512,High Risk,Priority: Personal retention call and customized offer
+0519-DRGTI,0,0.19967318928120853,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3551-GAEGL,0,0.1623145934866227,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5442-BHQNG,0,0.8160635554032051,High Risk,Priority: Personal retention call and customized offer
+5600-KTXFM,0,0.7753351502626773,High Risk,Priority: Personal retention call and customized offer
+4445-KWOKW,0,0.08778246137046343,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2959-MJHIC,1,0.8933998563207072,High Risk,Priority: Personal retention call and customized offer
+4587-VVTOX,1,0.9212514674095476,High Risk,Priority: Personal retention call and customized offer
+7105-MXJLL,0,0.20845322029533375,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1143-NMNQJ,1,0.9333482461842808,High Risk,Priority: Personal retention call and customized offer
+6845-RGTYS,1,0.5520205886501139,Medium Risk,Engagement: Loyalty benefits and service check-in
+3521-HTQTV,0,0.08061675329511894,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3207-OYBWH,1,0.5161495786273005,Medium Risk,Engagement: Loyalty benefits and service check-in
+2324-AALNO,0,0.10540991858975438,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1222-LRYKO,0,0.21366188100076433,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0015-UOCOJ,0,0.6614018275108655,High Risk,Priority: Personal retention call and customized offer
+7465-ZZRVX,0,0.9326942484490803,High Risk,Priority: Personal retention call and customized offer
+2954-PIBKO,0,0.0926025875293924,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5006-MXVRN,0,0.029493946207741886,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8914-RBTSB,1,0.5923490171252358,Medium Risk,Engagement: Loyalty benefits and service check-in
+5445-PZWGX,1,0.31914866291802757,Medium Risk,Engagement: Loyalty benefits and service check-in
+8413-YNHNV,0,0.04681972487446156,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3932-CMDTD,1,0.5985859075497153,Medium Risk,Engagement: Loyalty benefits and service check-in
+0301-KOBTQ,0,0.02724285658545723,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9565-DJPIB,1,0.7884174946096935,High Risk,Priority: Personal retention call and customized offer
+9591-YVTEB,0,0.49894532782665246,Medium Risk,Engagement: Loyalty benefits and service check-in
+3063-QFSZL,1,0.758724608524536,High Risk,Priority: Personal retention call and customized offer
+6917-YACBP,0,0.45452198565543883,Medium Risk,Engagement: Loyalty benefits and service check-in
+2277-VWCNI,0,0.7578901681521083,High Risk,Priority: Personal retention call and customized offer
+9894-QMIMJ,0,0.17171624136647032,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8224-KDLKN,0,0.008720392749739021,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2995-YWTCD,0,0.07978606050700551,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8028-PNXHQ,0,0.021048578289755357,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4376-KFVRS,0,0.04762096045727835,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8258-GSTJK,1,0.9095492294689697,High Risk,Priority: Personal retention call and customized offer
+6661-HBGWL,1,0.7354669604857828,High Risk,Priority: Personal retention call and customized offer
+1849-RJYIG,0,0.5562816189777953,Medium Risk,Engagement: Loyalty benefits and service check-in
+0886-QGENL,1,0.6775512149930975,High Risk,Priority: Personal retention call and customized offer
+4415-IJZTP,1,0.923946693451592,High Risk,Priority: Personal retention call and customized offer
+5419-CONWX,1,0.8643386413156171,High Risk,Priority: Personal retention call and customized offer
+6124-ACRHJ,0,0.556860552017757,Medium Risk,Engagement: Loyalty benefits and service check-in
+0376-YMCJC,1,0.6929107442782632,High Risk,Priority: Personal retention call and customized offer
+9039-RBEEE,1,0.28256698062558916,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9369-XFEHK,1,0.5963423736166475,Medium Risk,Engagement: Loyalty benefits and service check-in
+6345-ULYRW,1,0.2844522776911396,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7180-PISOG,1,0.8963476852422938,High Risk,Priority: Personal retention call and customized offer
+8069-RHUXK,0,0.0810082285742649,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5696-JVVQY,0,0.060197742445682226,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0895-LNKRC,0,0.09025907920512916,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2778-OCLGR,1,0.48792179332589514,Medium Risk,Engagement: Loyalty benefits and service check-in
+5702-SKUOB,0,0.3510663364602857,Medium Risk,Engagement: Loyalty benefits and service check-in
+6260-XLACS,0,0.07119589580802912,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5820-PTRYM,0,0.10573487709867253,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9251-AWQGT,0,0.005764118074011022,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1716-LSAMB,0,0.046879882036064885,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5829-NVSQN,0,0.13189319072448208,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5605-XNWEN,0,0.03580142454258418,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9986-BONCE,1,0.33380197166934444,Medium Risk,Engagement: Loyalty benefits and service check-in
+8849-GYOKR,1,0.3267719755735337,Medium Risk,Engagement: Loyalty benefits and service check-in
+7130-YXBRO,0,0.5251702262393592,Medium Risk,Engagement: Loyalty benefits and service check-in
+2495-INZWQ,1,0.8324757763537414,High Risk,Priority: Personal retention call and customized offer
+7351-KYHQH,0,0.4494060716168606,Medium Risk,Engagement: Loyalty benefits and service check-in
+1376-HHBDV,0,0.3362325904463295,Medium Risk,Engagement: Loyalty benefits and service check-in
+9465-RWMXL,1,0.6979767713579748,High Risk,Priority: Personal retention call and customized offer
+7969-FFOWG,0,0.011470789133350841,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2599-CZABP,0,0.39584031955404386,Medium Risk,Engagement: Loyalty benefits and service check-in
+1757-TCATG,0,0.03641785001769316,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7181-BQYBV,1,0.8017800271517824,High Risk,Priority: Personal retention call and customized offer
+7571-YXDAD,1,0.851929435424,High Risk,Priority: Personal retention call and customized offer
+3807-XHCJH,0,0.5143421856507309,Medium Risk,Engagement: Loyalty benefits and service check-in
+9318-NKNFC,1,0.5432073463323656,Medium Risk,Engagement: Loyalty benefits and service check-in
+9602-WCXPI,0,0.016715549671583892,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9050-IKDZA,0,0.870062882899084,High Risk,Priority: Personal retention call and customized offer
+8443-ZRDBZ,1,0.8900374011129567,High Risk,Priority: Personal retention call and customized offer
+8739-WWKDU,1,0.7943057294694152,High Risk,Priority: Personal retention call and customized offer
+6896-SRVYQ,0,0.5643639474203506,Medium Risk,Engagement: Loyalty benefits and service check-in
+2023-VQFDL,0,0.24837917919079766,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6968-GMKPR,0,0.5973822698242669,Medium Risk,Engagement: Loyalty benefits and service check-in
+5555-RNPGT,0,0.25107199069573205,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5955-EPOAZ,0,0.24181299719280902,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1448-PWKYE,1,0.8664728536672298,High Risk,Priority: Personal retention call and customized offer
+3413-CSSTH,0,0.32994995600590127,Medium Risk,Engagement: Loyalty benefits and service check-in
+7018-FPXHH,0,0.042498565811028746,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2798-NYLMZ,0,0.274103628937751,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8194-PEEBY,0,0.041486895592100934,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6048-QBXKL,0,0.693475645093816,High Risk,Priority: Personal retention call and customized offer
+5356-CSVSQ,0,0.6811944770535212,High Risk,Priority: Personal retention call and customized offer
+3612-YVGSJ,0,0.029662288337648612,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9025-ZRPVR,1,0.2165823336157721,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6646-VRFOL,1,0.7335173148612681,High Risk,Priority: Personal retention call and customized offer
+1036-GUDCL,0,0.18444172487328564,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0020-INWCK,0,0.2178597550321226,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4824-GUCBY,0,0.5483522218920915,Medium Risk,Engagement: Loyalty benefits and service check-in
+7666-WKRON,1,0.25227535507546267,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6608-QQLVK,1,0.8095137259638724,High Risk,Priority: Personal retention call and customized offer
+4378-BZYFP,0,0.03634640177950393,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4633-MKHYU,0,0.874355822580926,High Risk,Priority: Personal retention call and customized offer
+8637-XJIVR,1,0.5829257980481927,Medium Risk,Engagement: Loyalty benefits and service check-in
+3778-FOAQW,0,0.03439677380600508,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2057-ZBLPD,1,0.7551140332664145,High Risk,Priority: Personal retention call and customized offer
+0931-MHTEM,0,0.3805054044270338,Medium Risk,Engagement: Loyalty benefits and service check-in
+1240-KNSEZ,1,0.650113201619429,High Risk,Priority: Personal retention call and customized offer
+1963-VAUKV,1,0.5411078993319575,Medium Risk,Engagement: Loyalty benefits and service check-in
+9227-YBAXE,0,0.03256042085650928,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5049-MUBWG,0,0.19391638510324566,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6821-BUXUX,1,0.7819240890917613,High Risk,Priority: Personal retention call and customized offer
+7594-LZNWR,0,0.5449034393213752,Medium Risk,Engagement: Loyalty benefits and service check-in
+2509-TFPJU,0,0.029695369844262215,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3908-BLSYF,1,0.8444561481826275,High Risk,Priority: Personal retention call and customized offer
+4873-ILOLJ,1,0.7112386364622036,High Risk,Priority: Personal retention call and customized offer
+3594-IVHJZ,0,0.2579195686807702,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6218-KNUBD,0,0.45653381666065446,Medium Risk,Engagement: Loyalty benefits and service check-in
+5067-WJEUN,0,0.04095334436157786,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3780-DDGSE,0,0.3092415357634848,Medium Risk,Engagement: Loyalty benefits and service check-in
+3689-MOZGR,0,0.46306922740025336,Medium Risk,Engagement: Loyalty benefits and service check-in
+4223-BKEOR,0,0.17388212340526157,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0064-YIJGF,0,0.6101940946310486,High Risk,Priority: Personal retention call and customized offer
+0616-ATFGB,1,0.8236890421328927,High Risk,Priority: Personal retention call and customized offer
+3967-KXAPS,0,0.06899049652154461,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5339-TJFEK,0,0.45053596200549395,Medium Risk,Engagement: Loyalty benefits and service check-in
+0365-BZUWY,0,0.8225409546807998,High Risk,Priority: Personal retention call and customized offer
+1236-WFCDV,1,0.7306251708041218,High Risk,Priority: Personal retention call and customized offer
+0330-IVZHA,1,0.7708934653278298,High Risk,Priority: Personal retention call and customized offer
+6910-HADCM,1,0.8874126245662068,High Risk,Priority: Personal retention call and customized offer
+3094-JOJAI,0,0.5927304790617622,Medium Risk,Engagement: Loyalty benefits and service check-in
+3594-UVONA,1,0.22387884774166594,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2138-VFAPZ,0,0.06121622174611601,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4641-FROLU,0,0.03358743232144966,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7018-WBJNK,0,0.723329443199735,High Risk,Priority: Personal retention call and customized offer
+0083-PIVIK,0,0.21749737085897616,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1429-UYJSV,0,0.0460878582691291,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7115-IRDHS,0,0.013589793577235538,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3164-YAXFY,0,0.4083373457363717,Medium Risk,Engagement: Loyalty benefits and service check-in
+0916-KNFAJ,0,0.07288978333062432,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3244-CQPHU,0,0.16800493157769228,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6445-TNRXS,0,0.1418793219923413,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3211-ILJTT,1,0.5948169434879068,Medium Risk,Engagement: Loyalty benefits and service check-in
+3890-RTCMS,0,0.4742590125156281,Medium Risk,Engagement: Loyalty benefits and service check-in
+3724-BSCVH,0,0.04786985039636239,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1768-ZAIFU,1,0.8712828124021307,High Risk,Priority: Personal retention call and customized offer
+7432-FFVAR,0,0.21867245724233483,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6682-QJDGB,1,0.2781206014896752,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3635-QQRQD,0,0.026687879785858477,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7251-XFOIL,0,0.48906426815676524,Medium Risk,Engagement: Loyalty benefits and service check-in
+3926-CUQZX,1,0.73837981581676,High Risk,Priority: Personal retention call and customized offer
+9972-VAFJJ,0,0.34394444405308294,Medium Risk,Engagement: Loyalty benefits and service check-in
+6542-LWGXJ,0,0.7276900953845593,High Risk,Priority: Personal retention call and customized offer
+7343-EOBEU,0,0.32290924836582835,Medium Risk,Engagement: Loyalty benefits and service check-in
+5899-OUVKV,0,0.6659782414511093,High Risk,Priority: Personal retention call and customized offer
+1074-AMIOH,0,0.48655435831753624,Medium Risk,Engagement: Loyalty benefits and service check-in
+9152-AMKAK,0,0.17042345013829796,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6833-JMZYP,0,0.7818478071924201,High Risk,Priority: Personal retention call and customized offer
+3398-GCPMU,0,0.06492564464096823,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3391-JSQEW,0,0.29911103779905923,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7239-HZZCX,1,0.5643724981603596,Medium Risk,Engagement: Loyalty benefits and service check-in
+2908-ZTPNF,0,0.33024458002077195,Medium Risk,Engagement: Loyalty benefits and service check-in
+6979-ZNSFF,1,0.8722242191611275,High Risk,Priority: Personal retention call and customized offer
+0018-NYROU,0,0.7524231822877434,High Risk,Priority: Personal retention call and customized offer
+6797-UCJHZ,0,0.38327352401090425,Medium Risk,Engagement: Loyalty benefits and service check-in
+2364-UFROM,0,0.1931753999453666,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0909-SDHNU,0,0.48654465617915427,Medium Risk,Engagement: Loyalty benefits and service check-in
+6861-XWTWQ,1,0.9415655249897075,High Risk,Priority: Personal retention call and customized offer
+1139-WUOAH,0,0.0827569938929963,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7250-EQKIY,1,0.7051900270400625,High Risk,Priority: Personal retention call and customized offer
+7754-IXRMC,0,0.756062975334568,High Risk,Priority: Personal retention call and customized offer
+6284-AHOOQ,1,0.5897723673788079,Medium Risk,Engagement: Loyalty benefits and service check-in
+8821-XNHVZ,1,0.8649743198151743,High Risk,Priority: Personal retention call and customized offer
+4546-FOKWR,0,0.7459996490965317,High Risk,Priority: Personal retention call and customized offer
+4979-HPRFL,0,0.023783871074766934,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3352-ALMCK,0,0.7647928378948567,High Risk,Priority: Personal retention call and customized offer
+1045-LTCYT,0,0.27977969016239695,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4489-SNOJF,1,0.3037592065596146,Medium Risk,Engagement: Loyalty benefits and service check-in
+4191-XOVOM,0,0.5777759276245128,Medium Risk,Engagement: Loyalty benefits and service check-in
+1848-LBZHY,0,0.4481018939475729,Medium Risk,Engagement: Loyalty benefits and service check-in
+9092-GDZKO,0,0.2092934830072322,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9761-XUJWD,0,0.44917198921200013,Medium Risk,Engagement: Loyalty benefits and service check-in
+8059-UDZFY,0,0.6498509907979785,High Risk,Priority: Personal retention call and customized offer
+3378-AJRAO,0,0.06730078629368608,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7047-FWEYA,0,0.4965266407235555,Medium Risk,Engagement: Loyalty benefits and service check-in
+5268-DSMNQ,0,0.24422870728978452,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9940-RHLFB,1,0.8754203898017634,High Risk,Priority: Personal retention call and customized offer
+2606-RMDHZ,1,0.6374669230161238,High Risk,Priority: Personal retention call and customized offer
+0818-OCPZO,1,0.759367321853843,High Risk,Priority: Personal retention call and customized offer
+5120-ZBLAI,0,0.19575638091734326,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4631-OACRM,1,0.7636226598307364,High Risk,Priority: Personal retention call and customized offer
+8593-WHYHV,1,0.9272344229117315,High Risk,Priority: Personal retention call and customized offer
+4234-XTNEA,0,0.9155401143362121,High Risk,Priority: Personal retention call and customized offer
+3234-VKACU,0,0.6219962548114065,High Risk,Priority: Personal retention call and customized offer
+3745-HRPHI,0,0.06103952616707647,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7554-AKDQF,0,0.5357870748284475,Medium Risk,Engagement: Loyalty benefits and service check-in
+3197-ARFOY,0,0.6379732877988769,High Risk,Priority: Personal retention call and customized offer
+9121-PHQSR,0,0.775261059522419,High Risk,Priority: Personal retention call and customized offer
+1587-FKLZB,1,0.5910033261032738,Medium Risk,Engagement: Loyalty benefits and service check-in
+8058-DMYRU,0,0.6547970391171645,High Risk,Priority: Personal retention call and customized offer
+1264-FUHCX,0,0.23160940482845283,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4343-EJVQB,0,0.5679484131634458,Medium Risk,Engagement: Loyalty benefits and service check-in
+6713-OKOMC,0,0.49765807239460497,Medium Risk,Engagement: Loyalty benefits and service check-in
+3649-JPUGY,0,0.06673422600757423,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1004-NOZNR,0,0.29086549988913435,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9364-YKUVW,0,0.262121846147882,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6194-HBGQN,0,0.17947289202247815,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3229-USWAR,0,0.20425076883166632,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3658-KIBGF,1,0.6779130832870035,High Risk,Priority: Personal retention call and customized offer
+9643-YBLUR,0,0.420961019430907,Medium Risk,Engagement: Loyalty benefits and service check-in
+1845-ZLLIG,0,0.7340664195333098,High Risk,Priority: Personal retention call and customized offer
+0524-IAVZO,1,0.7819992009617815,High Risk,Priority: Personal retention call and customized offer
+5692-FPTAH,1,0.7672481799813474,High Risk,Priority: Personal retention call and customized offer
+6317-YPKDH,1,0.6649397563206793,High Risk,Priority: Personal retention call and customized offer
+9823-EALYC,0,0.031087419963432388,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9167-APMXZ,0,0.6896471607737229,High Risk,Priority: Personal retention call and customized offer
+8246-SHFGA,0,0.20444996647451505,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3413-DHLPB,0,0.5038626103879568,Medium Risk,Engagement: Loyalty benefits and service check-in
+2533-QVMSK,1,0.20320328960262066,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8751-EDEKA,0,0.5389808520762073,Medium Risk,Engagement: Loyalty benefits and service check-in
+2696-RZVZW,0,0.03073106063644509,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0484-JPBRU,0,0.19852355720766915,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8849-AYPTR,0,0.6171072682838515,High Risk,Priority: Personal retention call and customized offer
+8671-KKKOS,0,0.41613934902793775,Medium Risk,Engagement: Loyalty benefits and service check-in
+2824-MYYBN,0,0.7299320641004473,High Risk,Priority: Personal retention call and customized offer
+1112-CUNAO,1,0.7361146922165606,High Risk,Priority: Personal retention call and customized offer
+9221-OTIVJ,1,0.8699136125763821,High Risk,Priority: Personal retention call and customized offer
+5364-EVNIB,1,0.7850594364473057,High Risk,Priority: Personal retention call and customized offer
+3439-GVUSX,0,0.7684447390485065,High Risk,Priority: Personal retention call and customized offer
+1052-QJIBV,0,0.003328562783287274,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4504-YOULA,0,0.28778335312691244,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6292-TOSSS,0,0.07826118583595502,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9480-BQJEI,0,0.2942077627364181,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1043-UXOVO,0,0.12629469306886534,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4660-IRIBM,0,0.6075154098115355,High Risk,Priority: Personal retention call and customized offer
+9483-GCPWE,0,0.05580109925571354,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0835-DUUIQ,0,0.11524561246762481,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4077-HWUYD,0,0.02346482347724552,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6848-HJTXY,0,0.01681202255998845,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4184-VODJZ,0,0.3643430709038659,Medium Risk,Engagement: Loyalty benefits and service check-in
+7663-RGWBC,1,0.7177661853192435,High Risk,Priority: Personal retention call and customized offer
+0221-NAUXK,0,0.11185856022698362,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8378-LKJAF,0,0.6535842853555168,High Risk,Priority: Personal retention call and customized offer
+6857-VWJDT,1,0.9269454471070645,High Risk,Priority: Personal retention call and customized offer
+0114-IGABW,0,0.06347146955687717,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3177-LASXD,1,0.8901863451529438,High Risk,Priority: Personal retention call and customized offer
+5928-QLDHB,0,0.7832762692370312,High Risk,Priority: Personal retention call and customized offer
+2408-PSJVE,0,0.21686548850976384,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6661-EIPZC,0,0.30568717212653485,Medium Risk,Engagement: Loyalty benefits and service check-in
+6388-TABGU,0,0.09830528358521273,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0581-MDMPW,0,0.6821721322072608,High Risk,Priority: Personal retention call and customized offer
+2466-NEJOJ,0,0.24140893199968583,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9971-ZWPBF,0,0.6176499389356711,High Risk,Priority: Personal retention call and customized offer
+5650-YLIBA,0,0.7255091268019387,High Risk,Priority: Personal retention call and customized offer
+3977-QCRSL,0,0.3174390963064241,Medium Risk,Engagement: Loyalty benefits and service check-in
+4626-OZDTJ,0,0.18833692480643363,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4869-EPIUS,0,0.37842739161534267,Medium Risk,Engagement: Loyalty benefits and service check-in
+6164-HAQTX,0,0.040227464824072336,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7668-XCFYV,0,0.7996861314245362,High Risk,Priority: Personal retention call and customized offer
+7209-JCUDS,1,0.8559286723541106,High Risk,Priority: Personal retention call and customized offer
+3923-CSIHK,1,0.6283922232780356,High Risk,Priority: Personal retention call and customized offer
+1816-FLZDK,0,0.6353059773673635,High Risk,Priority: Personal retention call and customized offer
+0347-UBKUZ,0,0.280714420305397,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6345-FZOQH,0,0.026546104119289704,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9337-SRRNI,0,0.04406018864073754,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5458-CQJTA,1,0.03620833763160294,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4250-ZBWLV,1,0.4963011522840854,Medium Risk,Engagement: Loyalty benefits and service check-in
+7576-JMYWV,0,0.4705087796035076,Medium Risk,Engagement: Loyalty benefits and service check-in
+9298-WGMRW,0,0.07803084168598409,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4779-ZGICK,0,0.02880853536944583,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6434-TTGJP,0,0.08706325557160403,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2079-FBMZK,1,0.7054053677951705,High Risk,Priority: Personal retention call and customized offer
+7537-CBQUZ,0,0.45211882641718004,Medium Risk,Engagement: Loyalty benefits and service check-in
+1265-ZFOSD,0,0.03761435689888338,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2955-BJZHG,1,0.6937708711560943,High Risk,Priority: Personal retention call and customized offer
+7273-TEFQD,1,0.8767995429103828,High Risk,Priority: Personal retention call and customized offer
+4189-NAKJS,0,0.22239873043876457,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2150-OEGBV,0,0.04965556239554596,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3546-GHEAE,0,0.0631348305948186,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3244-DCJWY,1,0.9287815994503584,High Risk,Priority: Personal retention call and customized offer
+4072-IPYLT,0,0.2655627267944284,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8739-QOTTN,0,0.31679040078212134,Medium Risk,Engagement: Loyalty benefits and service check-in
+4634-JLRJT,0,0.6325137592548462,High Risk,Priority: Personal retention call and customized offer
+6036-TTFYU,0,0.3059386264542218,Medium Risk,Engagement: Loyalty benefits and service check-in
+5847-MXBEO,0,0.02023350744894159,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5371-VYLSX,0,0.5640745178286164,Medium Risk,Engagement: Loyalty benefits and service check-in
+2055-PDADH,1,0.787705437447876,High Risk,Priority: Personal retention call and customized offer
+7124-UGSUR,1,0.4085612407020831,Medium Risk,Engagement: Loyalty benefits and service check-in
+3258-SANFR,0,0.6374851364303068,High Risk,Priority: Personal retention call and customized offer
+2761-XECQW,0,0.5689989755858611,Medium Risk,Engagement: Loyalty benefits and service check-in
+5297-MDOIR,0,0.18197958515450138,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4713-LZDRV,1,0.8756539165847672,High Risk,Priority: Personal retention call and customized offer
+3466-RITXD,0,0.6211803531439574,High Risk,Priority: Personal retention call and customized offer
+0187-QSXOE,0,0.885906730020313,High Risk,Priority: Personal retention call and customized offer
+3982-DQLUS,0,0.3955818690518275,Medium Risk,Engagement: Loyalty benefits and service check-in
+0422-UXFAP,0,0.5230016116089262,Medium Risk,Engagement: Loyalty benefits and service check-in
+9851-KIELU,1,0.6836197731590926,High Risk,Priority: Personal retention call and customized offer
+4803-LBYPN,0,0.14714812817169712,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1156-ZFYDO,0,0.5268395794669826,Medium Risk,Engagement: Loyalty benefits and service check-in
+5950-AAAGJ,0,0.6060718163800531,High Risk,Priority: Personal retention call and customized offer
+4686-UXDML,0,0.7807180756828412,High Risk,Priority: Personal retention call and customized offer
+5469-CTCWN,1,0.31447533999345123,Medium Risk,Engagement: Loyalty benefits and service check-in
+9979-RGMZT,0,0.5692929806335174,Medium Risk,Engagement: Loyalty benefits and service check-in
+7623-TRNQN,1,0.592125284742777,Medium Risk,Engagement: Loyalty benefits and service check-in
+5542-TBBWB,0,0.9534903344541829,High Risk,Priority: Personal retention call and customized offer
+8535-SFUTN,0,0.5264016685156117,Medium Risk,Engagement: Loyalty benefits and service check-in
+9494-BDNNC,0,0.3841576929043582,Medium Risk,Engagement: Loyalty benefits and service check-in
+9450-TRJUU,0,0.6701464238239851,High Risk,Priority: Personal retention call and customized offer
+5759-RCVCB,1,0.6854069809472295,High Risk,Priority: Personal retention call and customized offer
+2832-SCUCO,0,0.36904527922039554,Medium Risk,Engagement: Loyalty benefits and service check-in
+8887-IPQNC,0,0.5532519930945334,Medium Risk,Engagement: Loyalty benefits and service check-in
+8495-PRWFH,0,0.41052746754729647,Medium Risk,Engagement: Loyalty benefits and service check-in
+6537-QLGEX,0,0.649904907442952,High Risk,Priority: Personal retention call and customized offer
+2606-PKWJB,0,0.08571860958173798,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1272-ILHFG,0,0.052360673569276574,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8805-JNRAZ,0,0.6604587147219217,High Risk,Priority: Personal retention call and customized offer
+7695-PKLCZ,0,0.022931730738985558,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7005-CCBKV,1,0.818768475884919,High Risk,Priority: Personal retention call and customized offer
+2305-MRGLV,0,0.39301483959894934,Medium Risk,Engagement: Loyalty benefits and service check-in
+3705-PSNGL,1,0.04408592415534695,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2266-SJNAT,0,0.32936959867310234,Medium Risk,Engagement: Loyalty benefits and service check-in
+5821-MMEIL,0,0.033277489654656496,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6518-LGAOV,1,0.6893067954907623,High Risk,Priority: Personal retention call and customized offer
+7742-MYPGI,0,0.4854800566057592,Medium Risk,Engagement: Loyalty benefits and service check-in
+2061-VVFST,0,0.2528376600896309,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6821-JPCDC,0,0.4530441540385245,Medium Risk,Engagement: Loyalty benefits and service check-in
+0436-TWFFZ,0,0.054403929020705184,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8970-ANWXO,0,0.2803924565283155,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3453-RTHJQ,0,0.7256876946482314,High Risk,Priority: Personal retention call and customized offer
+1069-QJOEE,0,0.040329401526419034,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0281-CNTZX,0,0.02201134516301179,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0058-EVZWM,0,0.4865810019029979,Medium Risk,Engagement: Loyalty benefits and service check-in
+6008-NAIXK,0,0.45675736394618305,Medium Risk,Engagement: Loyalty benefits and service check-in
+3191-CSNMG,0,0.8305950742022535,High Risk,Priority: Personal retention call and customized offer
+0909-SELIE,0,0.03467314493437634,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4237-CLSMM,0,0.3240132778739714,Medium Risk,Engagement: Loyalty benefits and service check-in
+5196-SGOAK,1,0.8875455458260948,High Risk,Priority: Personal retention call and customized offer
+6543-CPZMK,1,0.5693293273766187,Medium Risk,Engagement: Loyalty benefits and service check-in
+8272-ONJLV,0,0.5611627566252376,Medium Risk,Engagement: Loyalty benefits and service check-in
+3313-QKNKB,1,0.35833895776377084,Medium Risk,Engagement: Loyalty benefits and service check-in
+3675-EQOZA,0,0.29361120609386354,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7893-IXHRQ,1,0.45328175383592184,Medium Risk,Engagement: Loyalty benefits and service check-in
+3190-FZATL,0,0.2131957367076773,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2731-GJRDG,0,0.4578632835732422,Medium Risk,Engagement: Loyalty benefits and service check-in
+0076-LVEPS,0,0.2567928699010737,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2252-NKNSI,0,0.05558562539659768,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2897-DOVND,0,0.7921154881011367,High Risk,Priority: Personal retention call and customized offer
+4465-VDKIQ,0,0.6191535165427432,High Risk,Priority: Personal retention call and customized offer
+8652-YHIYU,0,0.36049563003549884,Medium Risk,Engagement: Loyalty benefits and service check-in
+8016-NCFVO,0,0.4769819620486799,Medium Risk,Engagement: Loyalty benefits and service check-in
+8626-PTQGE,0,0.04434163267778846,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9685-WKZGT,1,0.8154229238476848,High Risk,Priority: Personal retention call and customized offer
+7502-BNYGS,0,0.3247831465462581,Medium Risk,Engagement: Loyalty benefits and service check-in
+1619-YWUBB,0,0.042503778844910134,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0851-DFJKB,0,0.4693388430844155,Medium Risk,Engagement: Loyalty benefits and service check-in
+7009-PCARS,0,0.08500500590606365,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9258-CNWAC,0,0.0886797747903863,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0106-GHRQR,0,0.4454685777027383,Medium Risk,Engagement: Loyalty benefits and service check-in
+2984-RGEYA,0,0.015917013918140335,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0513-RBGPE,0,0.0712245292549966,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9122-UMROB,0,0.5073804884472826,Medium Risk,Engagement: Loyalty benefits and service check-in
+1265-HVPZB,0,0.1990129058626704,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2604-IJPDU,0,0.6344965937191771,High Risk,Priority: Personal retention call and customized offer
+8879-XUAHX,0,0.1359594815818601,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0975-UYDTX,0,0.21797271912703883,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5281-BUZGT,1,0.641317377290505,High Risk,Priority: Personal retention call and customized offer
+8314-HTWVE,0,0.05475033883398721,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1038-RQOST,0,0.1569345131779339,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5889-JTMUL,1,0.6494646678575076,High Risk,Priority: Personal retention call and customized offer
+9747-DDZOS,1,0.8623048182776025,High Risk,Priority: Personal retention call and customized offer
+2748-MYRVK,1,0.35056070781967663,Medium Risk,Engagement: Loyalty benefits and service check-in
+7654-YWJUF,0,0.18873317601412565,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6823-SIDFQ,0,0.016355931086516992,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7463-IFMQU,0,0.015479493876784559,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1658-XUHBX,0,0.5264171383552675,Medium Risk,Engagement: Loyalty benefits and service check-in
+8993-PHFWD,1,0.7571492962975861,High Risk,Priority: Personal retention call and customized offer
+2700-LUEVA,0,0.437960926365746,Medium Risk,Engagement: Loyalty benefits and service check-in
+1965-DDBWU,1,0.653002985299126,High Risk,Priority: Personal retention call and customized offer
+1768-HNVGJ,0,0.3533767921179431,Medium Risk,Engagement: Loyalty benefits and service check-in
+3858-XHYJO,0,0.3516731701689447,Medium Risk,Engagement: Loyalty benefits and service check-in
+2284-VFLKH,0,0.39564995100842326,Medium Risk,Engagement: Loyalty benefits and service check-in
+2609-IAICY,1,0.9334638915848589,High Risk,Priority: Personal retention call and customized offer
+8930-XOTDP,0,0.36826296084682336,Medium Risk,Engagement: Loyalty benefits and service check-in
+2434-EEVDB,0,0.15710275497946846,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4973-MGTON,0,0.015025080443747268,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6227-HWPWX,1,0.6074661337590239,High Risk,Priority: Personal retention call and customized offer
+1541-ETJZO,1,0.589392156039425,Medium Risk,Engagement: Loyalty benefits and service check-in
+3682-YEUWS,0,0.25992825233621203,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6953-PBDIN,0,0.04982696508830533,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6332-FBZRI,0,0.10713744507422113,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0754-EEBDC,0,0.05786589602873525,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2535-PBCGC,0,0.03877082523321964,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5167-ZFFMM,1,0.8848461698855762,High Risk,Priority: Personal retention call and customized offer
+2659-VXMWZ,1,0.3319732710477767,Medium Risk,Engagement: Loyalty benefits and service check-in
+0506-LVNGN,1,0.8032038254542602,High Risk,Priority: Personal retention call and customized offer
+0323-XWWTN,0,0.09421678678810673,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3679-XASPY,0,0.500957544310389,Medium Risk,Engagement: Loyalty benefits and service check-in
+4092-OFQZS,0,0.02350996708516806,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3227-WLKLI,0,0.047148477441817216,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0447-BEMNG,1,0.32203834881497395,Medium Risk,Engagement: Loyalty benefits and service check-in
+5968-HYJRZ,0,0.036630769844877724,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3331-HQDTW,1,0.5153850043721693,Medium Risk,Engagement: Loyalty benefits and service check-in
+4102-HLENU,0,0.06628469074950136,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0946-FKYTX,0,0.2937468974111828,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8869-LIHMK,0,0.23027481202324182,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1853-ARAAQ,0,0.5051764082757787,Medium Risk,Engagement: Loyalty benefits and service check-in
+2159-TURXX,0,0.2912345539552289,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6270-OMFIW,1,0.4381541343180915,Medium Risk,Engagement: Loyalty benefits and service check-in
+1230-QAJDW,0,0.5872049968225536,Medium Risk,Engagement: Loyalty benefits and service check-in
+0723-VSOBE,0,0.3380295973243621,Medium Risk,Engagement: Loyalty benefits and service check-in
+2585-KTFRE,0,0.5028284044055398,Medium Risk,Engagement: Loyalty benefits and service check-in
+7130-VTEWQ,1,0.8232253506817817,High Risk,Priority: Personal retention call and customized offer
+8406-LNMHF,0,0.20346973478426855,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7410-KTVFV,1,0.35363387626744647,Medium Risk,Engagement: Loyalty benefits and service check-in
+7074-STDCN,0,0.39394077372023617,Medium Risk,Engagement: Loyalty benefits and service check-in
+6980-IMXXE,0,0.009593191008888766,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0486-HECZI,1,0.49415082914427944,Medium Risk,Engagement: Loyalty benefits and service check-in
+7569-NMZYQ,0,0.08378337821966225,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4819-HJPIW,0,0.45549525972524113,Medium Risk,Engagement: Loyalty benefits and service check-in
+8309-PPCED,0,0.15552395209054162,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7312-XSBAT,0,0.6913908879624286,High Risk,Priority: Personal retention call and customized offer
+6598-RFFVI,1,0.1231840324775877,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9945-PSVIP,0,0.060386856769486574,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9531-NSBMR,0,0.04474102705646299,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9796-MVYXX,0,0.16624461049660152,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9512-UIBFX,1,0.6059818048808613,High Risk,Priority: Personal retention call and customized offer
+1657-DYMBM,0,0.03740999787241852,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5204-QZXPU,1,0.6736922017152817,High Risk,Priority: Personal retention call and customized offer
+9348-ROUAI,0,0.0700921323869785,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5288-AHOUP,0,0.7797762555050587,High Risk,Priority: Personal retention call and customized offer
+4724-WXVWF,0,0.4973442837421671,Medium Risk,Engagement: Loyalty benefits and service check-in
+0222-CNVPT,0,0.44673979616000026,Medium Risk,Engagement: Loyalty benefits and service check-in
+5447-VYTKW,0,0.24195454753132467,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9208-OLGAQ,0,0.7064411554875998,High Risk,Priority: Personal retention call and customized offer
+6770-XUAGN,1,0.5067122097941592,Medium Risk,Engagement: Loyalty benefits and service check-in
+7801-KICAO,0,0.705799098759699,High Risk,Priority: Personal retention call and customized offer
+8929-KSWIH,0,0.2412472288503046,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6599-GZWCM,0,0.4035499157066685,Medium Risk,Engagement: Loyalty benefits and service check-in
+2952-QAYZF,1,0.8741513738298007,High Risk,Priority: Personal retention call and customized offer
+2737-YNGYW,1,0.8858808093617563,High Risk,Priority: Personal retention call and customized offer
+1929-ZCBHE,0,0.165906757909621,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1166-PQLGG,0,0.01551904630067436,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2650-GYRYL,0,0.04763960056717274,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5627-TVBPP,0,0.04608845113070275,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7445-WMRBW,0,0.1250210281983736,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3223-DWFIO,0,0.7789970295673058,High Risk,Priority: Personal retention call and customized offer
+6704-UTUKK,0,0.5458912917076227,Medium Risk,Engagement: Loyalty benefits and service check-in
+8397-MVTAZ,1,0.7954370945559539,High Risk,Priority: Personal retention call and customized offer
+8882-TLVRW,0,0.06444986435445517,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8409-WQJUX,0,0.23941275922794977,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8218-FFJDS,0,0.020445798380712615,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3769-MHZNV,0,0.019375522371095664,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3301-VKTGC,0,0.15407660627390227,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7242-EDTYC,0,0.08123843425975476,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2817-LVCPP,0,0.03370512947865931,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3460-TJBWI,0,0.043719734387934445,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0377-JBKKT,0,0.23766497503159456,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8915-NNTRC,0,0.08010266638348977,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6856-RAURS,0,0.8886097745466233,High Risk,Priority: Personal retention call and customized offer
+0487-CRLZF,0,0.06720968953323297,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3807-BPOMJ,0,0.3780819667209212,Medium Risk,Engagement: Loyalty benefits and service check-in
+3006-XIMLN,1,0.9056577736427279,High Risk,Priority: Personal retention call and customized offer
+3750-CKVKH,1,0.8010471501882923,High Risk,Priority: Personal retention call and customized offer
+2391-SOORI,1,0.6176690627733575,High Risk,Priority: Personal retention call and customized offer
+6338-AVWCY,1,0.7917049905960211,High Risk,Priority: Personal retention call and customized offer
+3237-AJGEH,1,0.5876269841486802,Medium Risk,Engagement: Loyalty benefits and service check-in
+8695-ARGXZ,0,0.7346176629810577,High Risk,Priority: Personal retention call and customized offer
+6559-RAKOZ,0,0.46509373085842887,Medium Risk,Engagement: Loyalty benefits and service check-in
+1867-BDVFH,1,0.8006032818861679,High Risk,Priority: Personal retention call and customized offer
+3597-YASZG,0,0.22731082024595972,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6483-OATDN,0,0.4043896848569278,Medium Risk,Engagement: Loyalty benefits and service check-in
+7531-GQHME,0,0.2662031407950227,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8840-DQLGN,1,0.4777597901524149,Medium Risk,Engagement: Loyalty benefits and service check-in
+6583-SZVGP,0,0.4133771697462463,Medium Risk,Engagement: Loyalty benefits and service check-in
+8182-PNAGI,1,0.41300356854883535,Medium Risk,Engagement: Loyalty benefits and service check-in
+0315-LVCRK,0,0.7488618643862028,High Risk,Priority: Personal retention call and customized offer
+1853-UDXBW,1,0.8943022071222995,High Risk,Priority: Personal retention call and customized offer
+2930-UOTMB,1,0.23547697264960102,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6023-YEBUP,1,0.941692281346949,High Risk,Priority: Personal retention call and customized offer
+2995-UPRYS,1,0.3514510357464555,Medium Risk,Engagement: Loyalty benefits and service check-in
+7520-HQWJU,0,0.24565244797372027,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0691-NIKRI,0,0.4473816691054343,Medium Risk,Engagement: Loyalty benefits and service check-in
+3665-JATSN,0,0.5942627375539183,Medium Risk,Engagement: Loyalty benefits and service check-in
+8620-RJPZN,0,0.4911468491853876,Medium Risk,Engagement: Loyalty benefits and service check-in
+6993-YCOBK,0,0.23554823053577986,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8922-NPKBJ,0,0.023197014924321743,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4942-VZZOM,0,0.12318191043500093,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4701-LKOZD,0,0.05594687719845633,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7621-VPNET,0,0.512583716546045,Medium Risk,Engagement: Loyalty benefits and service check-in
+1345-ZUKID,0,0.04045749135739747,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7839-NUIAA,0,0.2634613459015244,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2758-RNWXS,0,0.33502563316956274,Medium Risk,Engagement: Loyalty benefits and service check-in
+8280-MQRQN,1,0.7824544720439337,High Risk,Priority: Personal retention call and customized offer
+5813-UECBU,1,0.6039992966123832,High Risk,Priority: Personal retention call and customized offer
+6139-ZZRBQ,0,0.04091966799366063,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6972-SNKKW,0,0.3084281743358857,Medium Risk,Engagement: Loyalty benefits and service check-in
+8433-WPJTV,0,0.35029260464828993,Medium Risk,Engagement: Loyalty benefits and service check-in
+7924-GJZFI,0,0.6403829479869142,High Risk,Priority: Personal retention call and customized offer
+4674-HGNUA,0,0.06385200864703361,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5380-WJKOV,1,0.7876444480330251,High Risk,Priority: Personal retention call and customized offer
+8111-RKSPX,1,0.8574287771452053,High Risk,Priority: Personal retention call and customized offer
+6319-QSUSR,0,0.29042419930072744,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1722-LDZJS,0,0.026907135467341952,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9279-CJEOJ,0,0.783504865760098,High Risk,Priority: Personal retention call and customized offer
+3768-NLUBH,1,0.6403770173866681,High Risk,Priority: Personal retention call and customized offer
+2674-MIAHT,0,0.8583323092106419,High Risk,Priority: Personal retention call and customized offer
+4452-QIIEB,0,0.5865463031614659,Medium Risk,Engagement: Loyalty benefits and service check-in
+6061-GWWAV,0,0.1426515865085207,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8393-DLHGA,1,0.6869962898580255,High Risk,Priority: Personal retention call and customized offer
+4678-DVQEO,1,0.7234048638104964,High Risk,Priority: Personal retention call and customized offer
+4709-LKHYG,0,0.050779572429439014,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4423-JWZJN,0,0.2729064378079056,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9209-NWPGU,0,0.18089766212986577,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7252-NTGSS,0,0.7549797215988464,High Risk,Priority: Personal retention call and customized offer
+2599-CIPQE,0,0.08614530983855757,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2987-BJXIK,0,0.05394695231104411,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5562-YJQGT,0,0.3083576095736198,Medium Risk,Engagement: Loyalty benefits and service check-in
+0923-PNFUB,1,0.7884167979008242,High Risk,Priority: Personal retention call and customized offer
+3077-RSNTJ,0,0.30378658501857325,Medium Risk,Engagement: Loyalty benefits and service check-in
+5828-AVIPD,1,0.5381690436278501,Medium Risk,Engagement: Loyalty benefits and service check-in
+6137-NICCO,0,0.8321005476967442,High Risk,Priority: Personal retention call and customized offer
+8430-TWCBX,0,0.05361583225753829,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0327-WFZSY,0,0.4746429429378464,Medium Risk,Engagement: Loyalty benefits and service check-in
+3096-WPXBT,0,0.2772076562024239,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9895-VFOXH,0,0.7426646826686266,High Risk,Priority: Personal retention call and customized offer
+3363-EWLGO,0,0.3253231608263986,Medium Risk,Engagement: Loyalty benefits and service check-in
+3594-KADLU,0,0.577413272017987,Medium Risk,Engagement: Loyalty benefits and service check-in
+0397-ZXWQF,0,0.03836137342583679,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7524-VRLPL,0,0.11042225854638296,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8096-LOIST,0,0.530519964762949,Medium Risk,Engagement: Loyalty benefits and service check-in
+2272-JKMSI,0,0.3950259373590407,Medium Risk,Engagement: Loyalty benefits and service check-in
+0928-JMXNP,0,0.8147668481940658,High Risk,Priority: Personal retention call and customized offer
+9274-UARKJ,0,0.7527689228368639,High Risk,Priority: Personal retention call and customized offer
+1485-YDHMM,0,0.38449454417245915,Medium Risk,Engagement: Loyalty benefits and service check-in
+4211-MMAZN,1,0.5264153272677577,Medium Risk,Engagement: Loyalty benefits and service check-in
+4706-DGAHW,0,0.838201948855649,High Risk,Priority: Personal retention call and customized offer
+5472-CVMDX,0,0.08404416871020622,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4464-JCOLN,1,0.09912391085174985,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1545-JFUML,0,0.16567936915599893,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9391-TTOYH,0,0.20850389043863013,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0603-TPMIB,0,0.020150580218852365,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9367-TCUYN,0,0.2735808134482593,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4075-JFPGR,0,0.3510199757461394,Medium Risk,Engagement: Loyalty benefits and service check-in
+0412-UCCNP,0,0.13313031659486682,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2519-LBNQL,0,0.5151718709914442,Medium Risk,Engagement: Loyalty benefits and service check-in
+1809-DMJHQ,1,0.6184960710098698,High Risk,Priority: Personal retention call and customized offer
+2322-VCZHZ,0,0.6087230764144245,High Risk,Priority: Personal retention call and customized offer
+3058-WQDRE,0,0.5753321190392057,Medium Risk,Engagement: Loyalty benefits and service check-in
+8166-ZZTFS,1,0.10867939220611106,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3126-WQMGH,0,0.3247079879740049,Medium Risk,Engagement: Loyalty benefits and service check-in
+4892-VLANZ,1,0.56199948843233,Medium Risk,Engagement: Loyalty benefits and service check-in
+9576-ANLXO,1,0.7782061948042789,High Risk,Priority: Personal retention call and customized offer
+9975-GPKZU,0,0.014709605796912717,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9194-GFVOI,0,0.06236806755383798,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1113-IUJYX,1,0.46819637282877236,Medium Risk,Engagement: Loyalty benefits and service check-in
+8711-LOBKY,0,0.023681199672235663,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3858-VOBET,1,0.7120112614301268,High Risk,Priority: Personal retention call and customized offer
+9030-QGZNL,0,0.043019928720311115,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0628-CNQRM,1,0.1565329425562859,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1735-XMJVH,0,0.28216378041149165,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9057-SIHCH,1,0.9629714428567856,High Risk,Priority: Personal retention call and customized offer
+7073-QETQY,0,0.05576158205167928,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7722-VJRQD,0,0.03390326477185497,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6158-HDPXZ,0,0.7723510307721718,High Risk,Priority: Personal retention call and customized offer
+3722-WPXTK,1,0.9213113750219765,High Risk,Priority: Personal retention call and customized offer
+6164-HXUGH,0,0.3029428401681623,Medium Risk,Engagement: Loyalty benefits and service check-in
+1302-TPUBN,0,0.07162994471565455,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9592-ERDKV,0,0.20249247954024566,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8445-DNBAE,0,0.7633807365240087,High Risk,Priority: Personal retention call and customized offer
+4547-LYTDD,1,0.6730533343365014,High Risk,Priority: Personal retention call and customized offer
+8221-HVAYI,0,0.0511461264442665,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5176-OLSKT,0,0.05375010698040037,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6048-UWKAL,0,0.1859649692593863,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7617-EYGLW,0,0.5087453011414063,Medium Risk,Engagement: Loyalty benefits and service check-in
+0685-MLYYM,1,0.8241865757324814,High Risk,Priority: Personal retention call and customized offer
+6777-TGHTM,1,0.44516450913195466,Medium Risk,Engagement: Loyalty benefits and service check-in
+4011-ARPHK,0,0.30326443090311955,Medium Risk,Engagement: Loyalty benefits and service check-in
+8495-LJDFO,0,0.4773017357098241,Medium Risk,Engagement: Loyalty benefits and service check-in
+2961-VNFKL,0,0.03963981528488734,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4531-AUZNK,0,0.26473002846750493,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6711-VTNRE,1,0.5468672879395875,Medium Risk,Engagement: Loyalty benefits and service check-in
+8097-VBQTZ,0,0.182969039095492,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0732-OCQOC,0,0.043774419699198895,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1471-GIQKQ,0,0.6588262756001135,High Risk,Priority: Personal retention call and customized offer
+1355-KUSBG,0,0.5958427104698701,Medium Risk,Engagement: Loyalty benefits and service check-in
+3325-FUYCG,1,0.33663966792795985,Medium Risk,Engagement: Loyalty benefits and service check-in
+9107-UKCKY,0,0.3422980615294222,Medium Risk,Engagement: Loyalty benefits and service check-in
+0480-KYJVA,0,0.011524852578655879,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1952-DVVSW,0,0.07542248890771826,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7159-FVYPK,0,0.5864652579821601,Medium Risk,Engagement: Loyalty benefits and service check-in
+5906-CVLHP,1,0.15247598561337908,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9648-BCHKM,0,0.0897666585714176,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4039-PIMHX,0,0.13052262669789397,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6500-JVEGC,0,0.2077730649863468,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4118-CEVPF,0,0.4125398782108238,Medium Risk,Engagement: Loyalty benefits and service check-in
+9227-LUNBG,1,0.7768200370677605,High Risk,Priority: Personal retention call and customized offer
+5148-ORICT,0,0.027954923279734156,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2925-VDZHY,0,0.0596261147083797,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9762-YAQAA,0,0.21018389247756755,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1666-JXLKU,0,0.8064200606128221,High Risk,Priority: Personal retention call and customized offer
+2263-SFSQZ,0,0.06322175847879684,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7471-MQPOS,0,0.24109656504720225,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4419-UJMUS,0,0.26873994910093707,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5524-KHNJP,0,0.24926102719435186,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4727-MCYZG,0,0.7635222865825285,High Risk,Priority: Personal retention call and customized offer
+3877-JRJIP,1,0.733996862447268,High Risk,Priority: Personal retention call and customized offer
+4329-YPDDQ,0,0.563452821719235,Medium Risk,Engagement: Loyalty benefits and service check-in
+6680-WKXRZ,1,0.854830210447361,High Risk,Priority: Personal retention call and customized offer
+9867-XOBQA,0,0.09436051022915706,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0906-QVPMS,0,0.1259100089616183,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9611-CTWIH,1,0.9196766384147876,High Risk,Priority: Personal retention call and customized offer
+0295-QVKPB,0,0.4925051843549097,Medium Risk,Engagement: Loyalty benefits and service check-in
+4632-XJMEX,0,0.10315052752954532,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0655-RBDUG,1,0.9218348579380735,High Risk,Priority: Personal retention call and customized offer
+1247-QBVSH,0,0.25882065826472284,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2369-FEVNO,0,0.6424861239882499,High Risk,Priority: Personal retention call and customized offer
+5832-EXGTT,0,0.26533838231919193,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2829-HYVZP,0,0.019313693717749287,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2096-XOTMO,0,0.31045459732858516,Medium Risk,Engagement: Loyalty benefits and service check-in
+9767-FFLEM,0,0.5253776183881307,Medium Risk,Engagement: Loyalty benefits and service check-in
+0969-RGKCU,0,0.01131144798400332,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2025-JKFWI,1,0.7657836646457802,High Risk,Priority: Personal retention call and customized offer
+8212-DJRCH,0,0.6631825447578681,High Risk,Priority: Personal retention call and customized offer
+4742-TXUEX,0,0.028217602131241058,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3978-YNKDD,0,0.04029443361582051,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9089-UOWJG,0,0.4197762650085619,Medium Risk,Engagement: Loyalty benefits and service check-in
+5271-YNWVR,1,0.1196986673947088,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0409-WTMPL,0,0.4001621208563297,Medium Risk,Engagement: Loyalty benefits and service check-in
+8042-RNLKO,0,0.12270711373485833,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6578-KRMAW,0,0.5220020081534229,Medium Risk,Engagement: Loyalty benefits and service check-in
+4282-MSACW,0,0.4627262525023537,Medium Risk,Engagement: Loyalty benefits and service check-in
+8053-WWDRO,1,0.3767383504174936,Medium Risk,Engagement: Loyalty benefits and service check-in
+3373-YZZYM,0,0.49619865621040626,Medium Risk,Engagement: Loyalty benefits and service check-in
+5222-IMUKT,0,0.6261236679052036,High Risk,Priority: Personal retention call and customized offer
+5158-RIVOP,0,0.05612258146041666,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3884-UEBXB,0,0.04966263708034669,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8023-QHAIO,0,0.4000983133829467,Medium Risk,Engagement: Loyalty benefits and service check-in
+5698-BQJOH,1,0.8919097501618103,High Risk,Priority: Personal retention call and customized offer
+6870-ZWMNX,0,0.0717265646341054,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4785-FCIFB,0,0.02343100693754564,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3672-YITQD,1,0.7823527312447431,High Risk,Priority: Personal retention call and customized offer
+0447-RXSGD,0,0.7605974159019859,High Risk,Priority: Personal retention call and customized offer
+4086-WITJG,0,0.017124262446065276,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7872-BAAZR,0,0.09404765233182112,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3589-PPVKW,0,0.6008753369813906,High Risk,Priority: Personal retention call and customized offer
+8720-RQSBJ,0,0.7731159841020683,High Risk,Priority: Personal retention call and customized offer
+7551-DACSP,1,0.4591030663315011,Medium Risk,Engagement: Loyalty benefits and service check-in
+7854-EKTJL,1,0.3479773114916309,Medium Risk,Engagement: Loyalty benefits and service check-in
+5373-SFODM,1,0.7063550629142702,High Risk,Priority: Personal retention call and customized offer
+2812-SFXMJ,0,0.5394731474540236,Medium Risk,Engagement: Loyalty benefits and service check-in
+3374-PZLXD,0,0.1727218101490011,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9860-LISIZ,0,0.1546436733623569,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1982-FEBTD,0,0.08497853567172985,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9402-ORRAH,0,0.7989352592716783,High Risk,Priority: Personal retention call and customized offer
+5014-WUQMG,0,0.3158512605337224,Medium Risk,Engagement: Loyalty benefits and service check-in
+7789-CRUVC,0,0.368719787748949,Medium Risk,Engagement: Loyalty benefits and service check-in
+1069-XAIEM,1,0.9504329027224524,High Risk,Priority: Personal retention call and customized offer
+9953-ZMKSM,0,0.04932302175296101,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8617-ENBDS,0,0.7588696006493411,High Risk,Priority: Personal retention call and customized offer
+7611-YKYTC,0,0.48032532407786127,Medium Risk,Engagement: Loyalty benefits and service check-in
+0071-NDAFP,0,0.05280410295855257,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4369-NYSCF,0,0.2726261791349572,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3841-CONLJ,0,0.8003205336847631,High Risk,Priority: Personal retention call and customized offer
+5159-YFPKQ,1,0.850681047843404,High Risk,Priority: Personal retention call and customized offer
+5052-PNLOS,1,0.889601485059037,High Risk,Priority: Personal retention call and customized offer
+7399-QHBJS,0,0.06337293809008895,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6834-NXDCA,1,0.7130884155219321,High Risk,Priority: Personal retention call and customized offer
+5198-HQAEN,0,0.3483496680134059,Medium Risk,Engagement: Loyalty benefits and service check-in
+1608-GMEWB,0,0.7391907380190988,High Risk,Priority: Personal retention call and customized offer
+1746-TGTWV,0,0.8224837500221251,High Risk,Priority: Personal retention call and customized offer
+6891-JPYFF,0,0.4645703213307928,Medium Risk,Engagement: Loyalty benefits and service check-in
+8173-RXAYP,0,0.02033197001657228,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4989-LIXVT,0,0.596872359261567,Medium Risk,Engagement: Loyalty benefits and service check-in
+9840-DVNDC,1,0.8145298026906899,High Risk,Priority: Personal retention call and customized offer
+2040-XBAVJ,0,0.09875250715230391,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6344-SFJVH,0,0.49168825294354057,Medium Risk,Engagement: Loyalty benefits and service check-in
+9548-LERKT,0,0.026651017956146553,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8709-KRDVL,0,0.7891677674688651,High Risk,Priority: Personal retention call and customized offer
+5976-JCJRH,1,0.7852306818304488,High Risk,Priority: Personal retention call and customized offer
+4829-AUOAX,1,0.6261545489364513,High Risk,Priority: Personal retention call and customized offer
+9286-BHDQG,0,0.05163588796294566,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9907-SWKKF,1,0.7809526927867129,High Risk,Priority: Personal retention call and customized offer
+8266-VBFQL,0,0.7726792007011068,High Risk,Priority: Personal retention call and customized offer
+4512-ZUIYL,1,0.8085288888670917,High Risk,Priority: Personal retention call and customized offer
+7503-QQRVF,1,0.6994942532627985,High Risk,Priority: Personal retention call and customized offer
+7923-IYJWY,0,0.22873100838575258,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9565-JSNFM,1,0.1985539623828405,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7359-WWYJV,0,0.10669877015763864,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6497-TILVL,0,0.3943636413231996,Medium Risk,Engagement: Loyalty benefits and service check-in
+5331-RGMTT,0,0.7019064671352921,High Risk,Priority: Personal retention call and customized offer
+2856-HYAPG,1,0.8924186388572368,High Risk,Priority: Personal retention call and customized offer
+0733-VUNUW,1,0.3406143458004376,Medium Risk,Engagement: Loyalty benefits and service check-in
+8966-KZXXA,0,0.03579631636475041,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0576-WNXXC,1,0.7523915183007711,High Risk,Priority: Personal retention call and customized offer
+7601-GNDYK,0,0.014894609049417567,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5228-EXCET,1,0.7621567194553732,High Risk,Priority: Personal retention call and customized offer
+9048-JVYVF,1,0.6046435486267183,High Risk,Priority: Personal retention call and customized offer
+2129-ALKBS,0,0.2216778110406361,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5240-CAOYT,0,0.3268989904833939,Medium Risk,Engagement: Loyalty benefits and service check-in
+8259-DZLIZ,0,0.1361713126651264,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9050-QLROH,1,0.6857414876216124,High Risk,Priority: Personal retention call and customized offer
+7037-MTYVW,0,0.053335349071041566,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0679-IDSTG,1,0.892008257878042,High Risk,Priority: Personal retention call and customized offer
+6376-GAHQE,1,0.8366867087465166,High Risk,Priority: Personal retention call and customized offer
+9732-KPKBW,1,0.642544900770225,High Risk,Priority: Personal retention call and customized offer
+6331-LWDTQ,1,0.5537621978533455,Medium Risk,Engagement: Loyalty benefits and service check-in
+0829-XXPLX,0,0.5853981463965229,Medium Risk,Engagement: Loyalty benefits and service check-in
+1170-SASML,0,0.47483081079593265,Medium Risk,Engagement: Loyalty benefits and service check-in
+8621-MNIHH,1,0.6832324884524088,High Risk,Priority: Personal retention call and customized offer
+5103-MHMHY,1,0.7454707386321475,High Risk,Priority: Personal retention call and customized offer
+6671-NGWON,0,0.3005992241397224,Medium Risk,Engagement: Loyalty benefits and service check-in
+1329-VHWNP,0,0.6342691613971131,High Risk,Priority: Personal retention call and customized offer
+7579-KKLOE,0,0.03939533815885856,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4049-ZPALD,0,0.21889832911057103,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6475-VHUIZ,0,0.34582477709427245,Medium Risk,Engagement: Loyalty benefits and service check-in
+6000-UKLWI,0,0.028550738440997397,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4589-IUAJB,0,0.01374678427328606,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5827-MWCZK,0,0.4287013209541208,Medium Risk,Engagement: Loyalty benefits and service check-in
+3540-RZJYU,1,0.6445867789578765,High Risk,Priority: Personal retention call and customized offer
+5327-XOKKY,0,0.14216425740714556,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5357-TZHPP,1,0.8349918416893527,High Risk,Priority: Personal retention call and customized offer
+9506-UXUSK,0,0.7063405659590555,High Risk,Priority: Personal retention call and customized offer
+1744-JHKYS,0,0.19228259761526414,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7926-IJOOU,0,0.4486306452970711,Medium Risk,Engagement: Loyalty benefits and service check-in
+3125-RAHBV,0,0.02175841014380453,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5178-LMXOP,1,0.9527879829808451,High Risk,Priority: Personal retention call and customized offer
+1986-PHGZF,0,0.434952757871777,Medium Risk,Engagement: Loyalty benefits and service check-in
+8128-YVJRG,1,0.5972986645700121,Medium Risk,Engagement: Loyalty benefits and service check-in
+8393-JMVMB,0,0.539921480124497,Medium Risk,Engagement: Loyalty benefits and service check-in
+9153-BTBVV,0,0.012273708689883514,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0719-SYFRB,1,0.4284651238743159,Medium Risk,Engagement: Loyalty benefits and service check-in
+9674-EHPPG,0,0.08866217735006081,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7056-IMHCC,1,0.7341561875299083,High Risk,Priority: Personal retention call and customized offer
+0379-DJQHR,0,0.08252584477317552,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2105-PHWON,0,0.5771392110126404,Medium Risk,Engagement: Loyalty benefits and service check-in
+9389-ACWBI,0,0.7337802104130219,High Risk,Priority: Personal retention call and customized offer
+5699-BNCAS,0,0.046440937148191856,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8455-HIRAQ,0,0.5270271598278213,Medium Risk,Engagement: Loyalty benefits and service check-in
+9233-PSYHO,0,0.429258469777076,Medium Risk,Engagement: Loyalty benefits and service check-in
+8821-KVZKQ,0,0.14608022217757954,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6668-CNMFP,0,0.35954756934321086,Medium Risk,Engagement: Loyalty benefits and service check-in
+3721-CNEYS,1,0.7908456550850848,High Risk,Priority: Personal retention call and customized offer
+6435-SRWBJ,0,0.8340752440880352,High Risk,Priority: Personal retention call and customized offer
+4538-WNTMJ,0,0.05831981872765246,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2108-YKQTY,1,0.6097671443454933,High Risk,Priority: Personal retention call and customized offer
+3097-NQYSN,1,0.8943044646073888,High Risk,Priority: Personal retention call and customized offer
+1395-OFUWC,0,0.3744852830412395,Medium Risk,Engagement: Loyalty benefits and service check-in
+7878-JGDKK,0,0.6775519720952184,High Risk,Priority: Personal retention call and customized offer
+8097-OMULG,0,0.18329827937241347,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1066-JKSGK,1,0.5767817943442988,Medium Risk,Engagement: Loyalty benefits and service check-in
+5975-BAICR,0,0.17788569672644094,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5445-GLVOT,0,0.596535984572806,Medium Risk,Engagement: Loyalty benefits and service check-in
+8402-EIVQS,0,0.338445569979148,Medium Risk,Engagement: Loyalty benefits and service check-in
+9572-WUKSB,0,0.6953826890964161,High Risk,Priority: Personal retention call and customized offer
+7629-WIXZF,0,0.33627670506650886,Medium Risk,Engagement: Loyalty benefits and service check-in
+7198-GLXTC,1,0.8759777184051747,High Risk,Priority: Personal retention call and customized offer
+5067-DGXLL,0,0.29033335406770594,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5774-QPLTF,0,0.023076761245634816,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3537-RYBHH,0,0.3309434466090578,Medium Risk,Engagement: Loyalty benefits and service check-in
+4002-BQWPQ,0,0.2380757262777953,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2165-VOEGB,1,0.3439175393856088,Medium Risk,Engagement: Loyalty benefits and service check-in
+4154-AQUGT,1,0.6749915026253983,High Risk,Priority: Personal retention call and customized offer
+5985-BEHZK,0,0.32929693424654033,Medium Risk,Engagement: Loyalty benefits and service check-in
+3450-WXOAT,0,0.3510781740103472,Medium Risk,Engagement: Loyalty benefits and service check-in
+6060-QBMGV,0,0.011836107693809056,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8696-JKZNU,1,0.7227282842560105,High Risk,Priority: Personal retention call and customized offer
+8429-XIBUM,1,0.6905243335714595,High Risk,Priority: Personal retention call and customized offer
+9445-SZLCH,1,0.528535133869778,Medium Risk,Engagement: Loyalty benefits and service check-in
+0876-WDUUZ,1,0.7562908324194721,High Risk,Priority: Personal retention call and customized offer
+6094-ZIVKX,0,0.12380608672421857,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5149-QYTTU,0,0.16298596455053216,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1474-JUWSM,0,0.18195072047016436,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3318-OSATS,1,0.829833899889284,High Risk,Priority: Personal retention call and customized offer
+2956-GGUCQ,1,0.6090179443013384,High Risk,Priority: Personal retention call and customized offer
+9753-OYLBX,0,0.5513197905948758,Medium Risk,Engagement: Loyalty benefits and service check-in
+8701-DGLVH,0,0.04224522289593414,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3211-AAPKX,0,0.670316628591206,High Risk,Priority: Personal retention call and customized offer
+3400-ESFUW,1,0.02203691484823428,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5136-GFPMB,0,0.5334067761491273,Medium Risk,Engagement: Loyalty benefits and service check-in
+8050-XGRVL,0,0.11170807892592023,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0778-NELLA,1,0.6350690635681482,High Risk,Priority: Personal retention call and customized offer
+5322-TEUJK,0,0.11993605582805467,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0623-EJQEG,0,0.29518268820405774,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6617-WLBQC,0,0.2135922942588599,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0824-VWDPO,0,0.22506884238620997,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3308-DGHKL,0,0.04791520325579045,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6557-BZXLQ,0,0.6739060538482704,High Risk,Priority: Personal retention call and customized offer
+9795-SHUHB,0,0.043746713388187274,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5339-PXDVH,0,0.7089846520219877,High Risk,Priority: Personal retention call and customized offer
+7016-NVRIC,0,0.27176441922166916,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8152-UOBNY,0,0.5223598832512008,Medium Risk,Engagement: Loyalty benefits and service check-in
+9254-RBFON,1,0.38680121395943845,Medium Risk,Engagement: Loyalty benefits and service check-in
+6723-CEGQI,0,0.09451534718236315,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4707-MAXGU,0,0.029695369844262215,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6166-ILMNY,1,0.8097286328018285,High Risk,Priority: Personal retention call and customized offer
+0040-HALCW,0,0.023316757590909377,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9804-ICWBG,1,0.9534903344541829,High Risk,Priority: Personal retention call and customized offer
+7876-BEUTG,0,0.5159522767029817,Medium Risk,Engagement: Loyalty benefits and service check-in
+2325-ZUSFD,1,0.11121407846810236,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0096-BXERS,0,0.639242623015266,High Risk,Priority: Personal retention call and customized offer
+9086-YJYXS,0,0.2474892784389527,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2309-OSFEU,1,0.6473493394771707,High Risk,Priority: Personal retention call and customized offer
+7740-BTPUX,0,0.32573430125925557,Medium Risk,Engagement: Loyalty benefits and service check-in
+7931-PXHFC,1,0.2548416651940814,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3694-GLTJM,0,0.2876599189815344,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0230-UBYPQ,0,0.10613023122389872,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2984-AFWNC,0,0.8337802329880813,High Risk,Priority: Personal retention call and customized offer
+4753-PADAS,0,0.3641648020451606,Medium Risk,Engagement: Loyalty benefits and service check-in
+7808-DVWEP,0,0.36309717919585244,Medium Risk,Engagement: Loyalty benefits and service check-in
+2103-ZRXFN,0,0.8057227884716854,High Risk,Priority: Personal retention call and customized offer
+3785-NRHYR,0,0.5631272013107149,Medium Risk,Engagement: Loyalty benefits and service check-in
+4640-UHDOS,1,0.4980366161636243,Medium Risk,Engagement: Loyalty benefits and service check-in
+0487-VVUVK,0,0.24065474247827193,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1784-EZDKJ,0,0.48019365504204115,Medium Risk,Engagement: Loyalty benefits and service check-in
+3627-FHKBK,1,0.6968355758256912,High Risk,Priority: Personal retention call and customized offer
+8375-KVTHK,0,0.42024228544190073,Medium Risk,Engagement: Loyalty benefits and service check-in
+5583-EJXRD,0,0.03880075399413059,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3030-YDNRM,0,0.7901554517099888,High Risk,Priority: Personal retention call and customized offer
+4342-HENTK,1,0.8032136616998791,High Risk,Priority: Personal retention call and customized offer
+2750-BJLSB,0,0.5227589777199942,Medium Risk,Engagement: Loyalty benefits and service check-in
+7881-EVUAD,1,0.7032013000476973,High Risk,Priority: Personal retention call and customized offer
+6000-APYLU,1,0.7923476812044481,High Risk,Priority: Personal retention call and customized offer
+7711-GQBZC,0,0.015914937847414004,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0822-QGCXA,0,0.3583605289331145,Medium Risk,Engagement: Loyalty benefits and service check-in
+1936-CZAKF,0,0.2089048921627062,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5980-BDHPY,0,0.014587583772608336,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7277-OZCGZ,0,0.572851007308375,Medium Risk,Engagement: Loyalty benefits and service check-in
+4324-AHJKS,0,0.4893972347355804,Medium Risk,Engagement: Loyalty benefits and service check-in
+0823-HSCDJ,1,0.6211045560247616,High Risk,Priority: Personal retention call and customized offer
+3556-BVQGL,0,0.04616436059561674,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2865-TCHJW,1,0.9213857365068521,High Risk,Priority: Personal retention call and customized offer
+0168-XZKBB,0,0.7939468943261907,High Risk,Priority: Personal retention call and customized offer
+4817-VYYWS,1,0.8115957613276349,High Risk,Priority: Personal retention call and customized offer
+0235-KGSLC,1,0.8920520959332454,High Risk,Priority: Personal retention call and customized offer
+4770-QAZXN,0,0.30728808847078654,Medium Risk,Engagement: Loyalty benefits and service check-in
+3785-KTYSH,0,0.07430628856740037,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4283-FUTGF,1,0.7491894204611185,High Risk,Priority: Personal retention call and customized offer
+4115-NZRKS,0,0.8878973448223608,High Risk,Priority: Personal retention call and customized offer
+6806-YDEUL,0,0.38694567364260607,Medium Risk,Engagement: Loyalty benefits and service check-in
+4128-ETESU,0,0.670468488096025,High Risk,Priority: Personal retention call and customized offer
+2085-JVGAD,0,0.19658046713795352,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4360-PNRQB,0,0.6276753712547241,High Risk,Priority: Personal retention call and customized offer
+4353-HYOJD,0,0.24414831139634985,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3179-GBRWV,0,0.3438606295598477,Medium Risk,Engagement: Loyalty benefits and service check-in
+4818-QIUFN,1,0.6041005697839864,High Risk,Priority: Personal retention call and customized offer
+7504-UWHNB,0,0.6049872013658264,High Risk,Priority: Personal retention call and customized offer
+5553-AOINX,0,0.4018813462267592,Medium Risk,Engagement: Loyalty benefits and service check-in
+3410-MHHUM,0,0.3646898364617626,Medium Risk,Engagement: Loyalty benefits and service check-in
+3192-LNKRK,0,0.5391434151351491,Medium Risk,Engagement: Loyalty benefits and service check-in
+1097-FSPVW,0,0.28213839817919456,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2483-XSSMZ,0,0.19977226236879692,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2732-ISEZX,0,0.24891619310194477,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7975-JMZNT,0,0.04966919064641979,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3606-SBKRY,0,0.42205508125450825,Medium Risk,Engagement: Loyalty benefits and service check-in
+1047-RNXZV,0,0.04900652713455988,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5174-ITUMV,0,0.44047862653642794,Medium Risk,Engagement: Loyalty benefits and service check-in
+0080-EMYVY,0,0.24759961613899445,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6956-SMUCM,1,0.8078675801917916,High Risk,Priority: Personal retention call and customized offer
+1265-BCFEO,0,0.04389859675892463,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3696-XRIEN,0,0.19974240264416918,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0853-TWRVK,0,0.1585835193454943,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6521-YYTYI,1,0.9007905872471705,High Risk,Priority: Personal retention call and customized offer
+7244-KXYZN,0,0.038493919347097304,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4946-EDSEW,1,0.3162521198500231,Medium Risk,Engagement: Loyalty benefits and service check-in
+1763-WQFUK,0,0.6029752411473105,High Risk,Priority: Personal retention call and customized offer
+2761-OCIAX,1,0.8142800788615092,High Risk,Priority: Personal retention call and customized offer
+2282-YGNOR,0,0.11927291181332296,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1862-QRWPE,0,0.023249056642109217,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8857-CUPFQ,0,0.05325111509932768,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5630-AHZIL,0,0.5127435200713006,Medium Risk,Engagement: Loyalty benefits and service check-in
+5949-EBSQK,1,0.44994895644242083,Medium Risk,Engagement: Loyalty benefits and service check-in
+8654-DHAOW,0,0.6653519902799946,High Risk,Priority: Personal retention call and customized offer
+4393-RYCRE,0,0.45172980773391896,Medium Risk,Engagement: Loyalty benefits and service check-in
+9297-EONCV,0,0.04159835758108447,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2272-WUSPA,0,0.15744715989595218,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6892-XPFPU,1,0.8312084186903362,High Risk,Priority: Personal retention call and customized offer
+7534-BFESC,1,0.7168706561025596,High Risk,Priority: Personal retention call and customized offer
+5027-YOCXN,0,0.3293227882212408,Medium Risk,Engagement: Loyalty benefits and service check-in
+9470-YFUYI,0,0.12071428692049817,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6518-KZXCB,0,0.0857719848820718,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8869-TORSS,1,0.10323602129413331,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8699-ASUFO,1,0.8390470903709796,High Risk,Priority: Personal retention call and customized offer
+3156-QLHBO,0,0.2329494558780387,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3011-WQKSZ,0,0.2677174367514537,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5533-NHFRF,0,0.5889606895651395,Medium Risk,Engagement: Loyalty benefits and service check-in
+2101-RANCD,0,0.6345790611502421,High Risk,Priority: Personal retention call and customized offer
+6817-WTYHE,0,0.7235137230446992,High Risk,Priority: Personal retention call and customized offer
+2482-CZGBB,1,0.7154448937002177,High Risk,Priority: Personal retention call and customized offer
+3523-QRQLL,1,0.2658196436757041,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4304-TSPVK,0,0.1681196228303062,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9489-UTFKA,0,0.4140606307651688,Medium Risk,Engagement: Loyalty benefits and service check-in
+1459-QNFQT,0,0.042371929073955795,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4983-CLMLV,0,0.5415442937869224,Medium Risk,Engagement: Loyalty benefits and service check-in
+1522-VVDMG,1,0.7436504732160895,High Risk,Priority: Personal retention call and customized offer
+8791-GFXLZ,0,0.4020377308088863,Medium Risk,Engagement: Loyalty benefits and service check-in
+2669-QVCRG,0,0.5158158202659899,Medium Risk,Engagement: Loyalty benefits and service check-in
+6199-IPCAO,0,0.062355097274819686,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8727-JQFHV,0,0.02223454902120858,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8819-IMISP,0,0.728536531072506,High Risk,Priority: Personal retention call and customized offer
+0924-BJCRC,0,0.5279943504125989,Medium Risk,Engagement: Loyalty benefits and service check-in
+7821-DPRQE,0,0.4427329032332549,Medium Risk,Engagement: Loyalty benefits and service check-in
+0556-FJEGU,0,0.061946577397332885,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9878-TNQGW,1,0.8763532156204017,High Risk,Priority: Personal retention call and customized offer
+1766-GKNMI,0,0.7972681885865168,High Risk,Priority: Personal retention call and customized offer
+7422-WNBTY,0,0.6511553302613933,High Risk,Priority: Personal retention call and customized offer
+5915-ANOEI,0,0.04814769005744448,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6651-AZVTJ,1,0.7360303986245634,High Risk,Priority: Personal retention call and customized offer
+2135-DQWAQ,0,0.8302719471941312,High Risk,Priority: Personal retention call and customized offer
+4685-TFLLS,0,0.09335305128112541,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+7766-CLTIC,0,0.47473559227257994,Medium Risk,Engagement: Loyalty benefits and service check-in
+3761-FLYZI,0,0.6022732044705218,High Risk,Priority: Personal retention call and customized offer
+2077-MPJQO,0,0.8560585148510397,High Risk,Priority: Personal retention call and customized offer
+4998-IKFSE,0,0.678098283276565,High Risk,Priority: Personal retention call and customized offer
+7587-RZNME,1,0.7726471408444224,High Risk,Priority: Personal retention call and customized offer
+4078-SAYYN,1,0.9297444036095808,High Risk,Priority: Personal retention call and customized offer
+8041-TMEID,0,0.21458322065764718,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3055-MJDSB,0,0.6733792067366395,High Risk,Priority: Personal retention call and customized offer
+3018-TFTSU,1,0.527458208990872,Medium Risk,Engagement: Loyalty benefits and service check-in
+8976-OQHGT,1,0.453152056545696,Medium Risk,Engagement: Loyalty benefits and service check-in
+4208-UFFGW,1,0.7920747911367023,High Risk,Priority: Personal retention call and customized offer
+2718-YSKCS,0,0.024126385451760025,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5269-NRGDP,0,0.26114340475420034,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9138-EFSMO,0,0.2896979692175457,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1926-QUZNN,0,0.018620695192935098,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5701-ZIKJE,0,0.4639980388738197,Medium Risk,Engagement: Loyalty benefits and service check-in
+2546-KZAAT,0,0.16451184953032336,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1469-LBJQJ,0,0.6895261136368759,High Risk,Priority: Personal retention call and customized offer
+5186-SAMNZ,1,0.88076674951431,High Risk,Priority: Personal retention call and customized offer
+6810-VCAEX,0,0.10771551395527686,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1534-OULXE,0,0.06878714277937259,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9470-RTWDV,0,0.2951262288940833,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0297-RBCSG,0,0.32926425427377115,Medium Risk,Engagement: Loyalty benefits and service check-in
+7029-RPUAV,1,0.773540242567925,High Risk,Priority: Personal retention call and customized offer
+6519-ZHPXP,0,0.11737079829696244,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5091-HFAZW,0,0.7789558582481031,High Risk,Priority: Personal retention call and customized offer
+7609-NRNCA,0,0.03917837112761255,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+6734-FQAJX,0,0.24646662324623203,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5996-DAOQL,0,0.5654813087615013,Medium Risk,Engagement: Loyalty benefits and service check-in
+1320-HTRDR,1,0.8871558396844322,High Risk,Priority: Personal retention call and customized offer
+6924-TDGMT,0,0.07473181122794811,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+9073-ZZIAY,0,0.06098711628847469,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8782-NUUOL,0,0.21203282362275297,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2789-CZANW,0,0.18076904539470626,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5206-XZZQI,0,0.431487974709662,Medium Risk,Engagement: Loyalty benefits and service check-in
+7690-KPNCU,0,0.2034973264334683,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5701-SVCWR,0,0.4703191821505254,Medium Risk,Engagement: Loyalty benefits and service check-in
+3996-ZNWYK,0,0.01106554449516127,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8963-MQVYN,0,0.20929479664294512,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5376-DEQCP,1,0.9255039704091174,High Risk,Priority: Personal retention call and customized offer
+1328-EUZHC,0,0.02192047890435988,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1303-SRDOK,0,0.16275048450601537,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2582-FFFZR,0,0.6586211850696415,High Risk,Priority: Personal retention call and customized offer
+4750-ZRXIU,1,0.9240435977987013,High Risk,Priority: Personal retention call and customized offer
+6732-FZUGP,0,0.23846992862694416,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3638-DIMPH,0,0.3733358586912661,Medium Risk,Engagement: Loyalty benefits and service check-in
+9372-TXXPS,0,0.03315246042657716,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0750-EBAIU,0,0.3401700369608848,Medium Risk,Engagement: Loyalty benefits and service check-in
+7410-YTJIK,1,0.8014526115499708,High Risk,Priority: Personal retention call and customized offer
+6695-FRVEC,0,0.041720888474961054,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8490-BXHEO,0,0.7023426409788593,High Risk,Priority: Personal retention call and customized offer
+9955-QOPOY,0,0.24317779457079014,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+5313-FPXWG,0,0.10172602272790023,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+0902-RFHOF,0,0.020466240634333194,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4646-QZXTF,0,0.41980897135654105,Medium Risk,Engagement: Loyalty benefits and service check-in
+2205-LPVGL,0,0.13525913949796464,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2043-WVTQJ,0,0.6006026819439214,High Risk,Priority: Personal retention call and customized offer
+3831-YCPUO,0,0.0611102940193285,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8404-VIOMB,0,0.0355087818653129,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3319-DWOEP,1,0.8842528745387955,High Risk,Priority: Personal retention call and customized offer
+3594-BDSOA,0,0.04203848971908588,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8318-LCNBW,0,0.19282319734130635,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+4012-ZTHBR,0,0.48267695068798,Medium Risk,Engagement: Loyalty benefits and service check-in
+7673-BQGKU,0,0.010320463736161495,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8908-SLFCJ,0,0.040865056782310255,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+2123-AGEEN,0,0.8856004698822962,High Risk,Priority: Personal retention call and customized offer
+2675-IJRGJ,0,0.07930988468929648,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+1902-XBTFB,1,0.6581099788930902,High Risk,Priority: Personal retention call and customized offer
+4693-VWVBO,0,0.38427190816335277,Medium Risk,Engagement: Loyalty benefits and service check-in
+1600-DILPE,0,0.5231626994585239,Medium Risk,Engagement: Loyalty benefits and service check-in
+0128-MKWSG,0,0.3251320118985383,Medium Risk,Engagement: Loyalty benefits and service check-in
+1179-INLAT,0,0.09145888100601539,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+3891-NLXJB,0,0.0643032645696395,Low Risk,Maintain: Regular engagement and satisfaction monitoring
+8957-THMOA,0,0.029106750390889745,Low Risk,Maintain: Regular engagement and satisfaction monitoring
